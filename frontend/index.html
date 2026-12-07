@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Combien ma voiture ? — Used-car price estimator (Algeria)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>Combien ma voiture ?</h1>
+      <p class="sub">Estimate the price of a used car on the Algerian market.</p>
+    </header>
+
+    <form id="car-form">
+      <label>Brand
+        <select id="brand" required><option value="">Loading…</option></select>
+      </label>
+      <label>Model
+        <select id="model" required disabled><option value="">Choose a brand first</option></select>
+      </label>
+      <div class="row">
+        <label>Year <input id="year" type="number" required /></label>
+        <label>Mileage (km) <input id="mileage_km" type="number" min="0" step="1000" placeholder="120000" /></label>
+      </div>
+      <div class="row">
+        <label>Fuel <select id="fuel"><option value="">—</option></select></label>
+        <label>Gearbox <select id="gearbox"><option value="">—</option></select></label>
+      </div>
+      <div class="row">
+        <label>Wilaya <select id="wilaya"><option value="">—</option></select></label>
+        <label>Engine (cc) <input id="engine_cc" type="number" min="600" max="7000" step="100" placeholder="1500" /></label>
+      </div>
+      <button type="submit" id="submit">Estimate price</button>
+    </form>
+
+    <section id="result" hidden>
+      <p class="label">Estimated price</p>
+      <p class="price" id="price"></p>
+      <p class="range" id="range"></p>
+      <p class="note">80% of similar cars in our test data sold within this range.
+        Model version <span id="version"></span>.</p>
+    </section>
+    <p id="error" class="error" hidden></p>
+
+    <footer>Built with scikit-learn, FastAPI and Supabase · <a href="https://github.com/YOUR_USERNAME/used-car-predictor-dz">Source</a></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

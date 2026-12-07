@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+
+# data and artifacts
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+# models/model.joblib IS committed (≈5 MB, compressed) so the API host can load it.
+# Never commit a model trained on the synthetic data — retrain on real data first.
