@@ -8,12 +8,12 @@ A finished simple project beats an unfinished ambitious one.
 
 ## Week 0 — Setup (1–2 evenings, ~3 h)
 
-- [ ] Create a GitHub repo `used-car-predictor-dz`, push this skeleton
-- [ ] Create venv, `pip install -r requirements.txt`
-- [ ] `python scripts/make_fake_data.py` → `python -m src.clean` → `python -m src.train`
+- [ ] Create a GitHub repo `used-car-predictor-dz`, push this skeleton (local git repo + first commit done — you still need to create the remote on github.com and push, since that needs your account)
+- [x] Create venv, `pip install -r requirements.txt`
+- [x] `python scripts/make_fake_data.py` → `python -m src.clean` → `python -m src.train`
       (the whole pipeline runs on **synthetic** data before you have real data — this de-risks everything)
-- [ ] `uvicorn api.main:app --reload`, open http://127.0.0.1:8000/docs, try `/predict`
-- [ ] Create a free Supabase project, run `supabase/schema.sql` in the SQL editor, fill `.env`
+- [x] `uvicorn api.main:app --reload`, open http://127.0.0.1:8000/docs, try `/predict`
+- [ ] Create a free Supabase project, run `supabase/schema.sql` in the SQL editor, fill `.env` (needs your Supabase account — schema.sql and .env.example are ready to go)
 
 **Deliverable:** pipeline runs end to end on fake data. ✅
 
