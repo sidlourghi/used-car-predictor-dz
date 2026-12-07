@@ -24,10 +24,15 @@ A finished simple project beats an unfinished ambitious one.
 **Goal: 1,000–5,000 real listings in `data/raw/listings_raw.csv`.**
 
 1. **Pick sources (2 h)**
-   - [ ] List 2–3 Algerian car-listing websites you know.
-   - [ ] For each: read the Terms of Service (look for "scraping", "robots", "automated", "extraction").
-   - [ ] Run `python scraper/robots_check.py <listing-page-url>` for each.
-   - [ ] Write the result per source in `docs/DATA_CARD.md` (allowed / not allowed / unclear → treat as not allowed).
+   - [x] List 2–3 Algerian car-listing websites you know. (checked 7: Ouedkniss, CarAlgeria, Keurosti, ElMarkez, Mehwari, Tonobiles, Weshcardz, SayaratDZ)
+   - [x] For each: read the Terms of Service (look for "scraping", "robots", "automated", "extraction").
+   - [x] Run `python scraper/robots_check.py <listing-page-url>` for each. (done via robots.txt checks; see docs/DATA_CARD.md)
+   - [x] Write the result per source in `docs/DATA_CARD.md` (allowed / not allowed / unclear → treat as not allowed).
+         **Result: every source rejected** — Ouedkniss forbids extraction in its ToS, ElMarkez/Mehwari
+         carry an explicit no-AI-training robots signal, CarAlgeria/Keurosti have no real ToS ("unclear"
+         → "no"), and three sites are technically unreachable. No Algeria-specific public dataset exists
+         either (checked Kaggle, Hugging Face, GitHub). **Paused — waiting on a real dataset from the
+         project owner before continuing cleaning/EDA/modeling.**
 2. **Inspect pages (2 h)**
    - [ ] Open a listing page, right-click → Inspect. Is the data in the HTML (BeautifulSoup works)
          or loaded by JavaScript (HTML is almost empty)?
