@@ -3,14 +3,38 @@ const API_URL = "http://127.0.0.1:8000";
 
 const $ = (id) => document.getElementById(id);
 let options = null;
+let modelInfo = null;
 
-const fmtDzd = (n) => new Intl.NumberFormat("fr-DZ").format(n) + " DA";
-const fmtMillions = (n) => `${Math.round(n / 10000)} millions`;
 const titleCase = (s) => s.replace(/\b\w/g, (c) => c.toUpperCase());
+const fmtMoney = (n, currency) => new Intl.NumberFormat(undefined, { maximumFractionDigits: 0 }).format(n) + " " + currency;
 
 function fillSelect(select, values, placeholder = "—") {
   select.innerHTML = `<option value="">${placeholder}</option>` +
     values.map((v) => `<option value="${v}">${titleCase(v)}</option>`).join("");
+}
+
+function showError(msg) {
+  $("error").textContent = msg;
+  $("error").hidden = false;
+}
+
+async function loadModelInfo() {
+  try {
+    const res = await fetch(`${API_URL}/model-info`);
+    modelInfo = await res.json();
+    const banner = $("dataset-banner");
+    if (modelInfo.consistency_error) {
+      banner.textContent = "This model is misconfigured and cannot be trusted: " + modelInfo.consistency_error;
+      banner.className = "banner banner-error";
+    } else {
+      banner.textContent = `Active model trained on ${modelInfo.country} market data (${modelInfo.currency}). ` +
+        `This is NOT an Algerian-market price — see the limitations note below.`;
+      banner.className = modelInfo.country === "Algeria" ? "banner" : "banner banner-warning";
+    }
+    banner.hidden = false;
+  } catch {
+    // non-fatal: the prediction form still works without this banner
+  }
 }
 
 async function loadOptions() {
@@ -20,9 +44,12 @@ async function loadOptions() {
     fillSelect($("brand"), options.brands, "Choose a brand");
     fillSelect($("fuel"), options.fuels);
     fillSelect($("gearbox"), options.gearboxes);
-    fillSelect($("wilaya"), options.wilayas);
     const [minY, maxY] = options.year_range;
     Object.assign($("year"), { min: minY, max: maxY + 1, placeholder: String(maxY - 8) });
+
+    const hasWilaya = options.wilayas && options.wilayas.length > 0;
+    $("wilaya-row").hidden = !hasWilaya;
+    if (hasWilaya) fillSelect($("wilaya"), options.wilayas);
   } catch {
     showError("Cannot reach the API. Is it running?");
   }
@@ -33,11 +60,6 @@ $("brand").addEventListener("change", (e) => {
   fillSelect($("model"), models, models.length ? "Choose a model" : "Choose a brand first");
   $("model").disabled = !models.length;
 });
-
-function showError(msg) {
-  $("error").textContent = msg;
-  $("error").hidden = false;
-}
 
 $("car-form").addEventListener("submit", async (e) => {
   e.preventDefault();
@@ -50,7 +72,7 @@ $("car-form").addEventListener("submit", async (e) => {
   const body = {
     brand: str("brand"), model: str("model"), year: num("year"),
     mileage_km: num("mileage_km"), fuel: str("fuel"), gearbox: str("gearbox"),
-    wilaya: str("wilaya"), engine_cc: num("engine_cc"),
+    wilaya: $("wilaya-row").hidden ? null : str("wilaya"), engine_cc: num("engine_cc"),
   };
 
   try {
@@ -64,9 +86,11 @@ $("car-form").addEventListener("submit", async (e) => {
       throw new Error(err.detail?.[0]?.msg ?? err.detail ?? `Error ${res.status}`);
     }
     const p = await res.json();
-    $("price").textContent = `${fmtMillions(p.price_dzd)} · ${fmtDzd(p.price_dzd)}`;
-    $("range").textContent = `Between ${fmtMillions(p.low_dzd)} and ${fmtMillions(p.high_dzd)}`;
+    $("price").textContent = fmtMoney(p.price, p.currency);
+    $("range").textContent = `Between ${fmtMoney(p.low, p.currency)} and ${fmtMoney(p.high, p.currency)}`;
+    $("millions").textContent = p.price_millions != null ? `(${Math.round(p.price_millions)} millions)` : "";
     $("version").textContent = p.model_version;
+    $("result-country").textContent = p.country;
     $("result").hidden = false;
   } catch (err) {
     showError(err.message);
@@ -76,4 +100,5 @@ $("car-form").addEventListener("submit", async (e) => {
   }
 });
 
+loadModelInfo();
 loadOptions();

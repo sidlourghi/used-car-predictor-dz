@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dataset &amp; Model Status</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>Dataset &amp; Model Status</h1>
+      <p class="sub">Read-only status. To add a dataset, use the <a href="add-dataset.html">Add Dataset</a>
+        page or the scripts documented in the README — this page only shows the result.</p>
+      <nav class="tabs"><a href="index.html">Estimate</a><a href="datasets.html" class="active">Dataset &amp; Model</a><a href="add-dataset.html">Add Dataset</a></nav>
+    </header>
+
+    <h2>Active model</h2>
+    <table id="model-table"><tbody></tbody></table>
+
+    <h2>Datasets (registry)</h2>
+    <table id="datasets-table">
+      <thead><tr><th>ID</th><th>Country</th><th>Currency</th><th>Rows</th><th>Status</th></tr></thead>
+      <tbody></tbody>
+    </table>
+
+    <p id="error" class="error" hidden></p>
+    <footer>Data from <code>GET /model-info</code> and <code>GET /datasets</code>.</footer>
+  </main>
+  <script>
+    const API_URL = "http://127.0.0.1:8000";
+    // Country, currency, dataset names etc. come from whatever a user typed in the
+    // Add Dataset form — never trust them as HTML. Escape before interpolating.
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+    }[c]));
+    const row = (...cells) => `<tr>${cells.map((c) => `<td>${c}</td>`).join("")}</tr>`;
+
+    async function load() {
+      try {
+        const [info, regRes] = await Promise.all([
+          fetch(`${API_URL}/model-info`).then((r) => r.json()),
+          fetch(`${API_URL}/datasets`).then((r) => r.json()),
+        ]);
+
+        const m = info.metrics || {};
+        document.querySelector("#model-table tbody").innerHTML = [
+          row("Version", esc(info.version)), row("Trained on dataset", esc(info.dataset_id ?? "(legacy, pre-versioning)")),
+          row("Country / currency", `${esc(info.country)} / ${esc(info.currency)}`),
+          row("Best model", esc(info.best_model)),
+          row("Test MAE", m.mae != null ? `${Math.round(m.mae).toLocaleString()} ${esc(info.currency)}` : "—"),
+          row("Test MAPE", m.mape_pct != null ? `${m.mape_pct}%` : "—"),
+          row("R²", m.r2 ?? "—"),
+          row("80% interval coverage", m.interval_coverage_test != null ? `${(m.interval_coverage_test * 100).toFixed(1)}%` : "—"),
+          row("Consistency check", info.consistency_error ? `<span class="tag tag-archived">${esc(info.consistency_error)}</span>` : '<span class="tag">ok</span>'),
+        ].join("");
+
+        const tbody = document.querySelector("#datasets-table tbody");
+        tbody.innerHTML = Object.entries(regRes.datasets || {}).map(([id, d]) =>
+          row(esc(id), esc(d.country), esc(d.currency), esc(d.n_rows),
+            `<span class="tag ${d.status === "active" ? "" : "tag-archived"}">${esc(d.status)}</span>`)
+        ).join("") || `<tr><td colspan="5">No datasets registered.</td></tr>`;
+      } catch {
+        document.getElementById("error").textContent = "Cannot reach the API. Is it running?";
+        document.getElementById("error").hidden = false;
+      }
+    }
+    load();
+  </script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+model,cv_mae_log,mae,mape_pct,r2
+hist_gradient_boosting,0.0945,110857,8.81,0.9716
+random_forest,0.093,114377,8.79,0.9702
+ridge,0.1564,153886,15.65,0.9442
+baseline_median,,683872,67.36,0.1527

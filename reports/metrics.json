@@ -1,0 +1,43 @@
+{
+  "version": "2026-12-08",
+  "country": "Algeria",
+  "currency": "DZD",
+  "dataset_id": null,
+  "n_rows": 2903,
+  "n_train": 2322,
+  "n_test": 581,
+  "best_model": "random_forest",
+  "interval": "80%",
+  "interval_coverage_test": 0.673,
+  "interval_median_relative_width": 0.2278,
+  "comparison": [
+    {
+      "model": "hist_gradient_boosting",
+      "cv_mae_log": 0.0945,
+      "mae": 110857,
+      "mape_pct": 8.81,
+      "r2": 0.9716
+    },
+    {
+      "model": "random_forest",
+      "cv_mae_log": 0.093,
+      "mae": 114377,
+      "mape_pct": 8.79,
+      "r2": 0.9702
+    },
+    {
+      "model": "ridge",
+      "cv_mae_log": 0.1564,
+      "mae": 153886,
+      "mape_pct": 15.65,
+      "r2": 0.9442
+    },
+    {
+      "model": "baseline_median",
+      "cv_mae_log": NaN,
+      "mae": 683872,
+      "mape_pct": 67.36,
+      "r2": 0.1527
+    }
+  ]
+}

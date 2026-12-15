@@ -3,15 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Combien ma voiture ? — Used-car price estimator (Algeria)</title>
+  <title>Used-Car Price Predictor</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <main class="card">
     <header>
-      <h1>Combien ma voiture ?</h1>
-      <p class="sub">Estimate the price of a used car on the Algerian market.</p>
+      <h1>Used-Car Price Predictor</h1>
+      <p class="sub">A used-car price estimator, built for the Algerian market.</p>
+      <nav class="tabs"><a href="index.html" class="active">Estimate</a><a href="datasets.html">Dataset &amp; Model</a><a href="add-dataset.html">Add Dataset</a></nav>
     </header>
+
+    <p id="dataset-banner" class="banner" hidden></p>
 
     <form id="car-form">
       <label>Brand
@@ -29,22 +32,23 @@
         <label>Gearbox <select id="gearbox"><option value="">—</option></select></label>
       </div>
       <div class="row">
-        <label>Wilaya <select id="wilaya"><option value="">—</option></select></label>
+        <label id="wilaya-row" hidden>Wilaya (province) <select id="wilaya"><option value="">—</option></select></label>
         <label>Engine (cc) <input id="engine_cc" type="number" min="600" max="7000" step="100" placeholder="1500" /></label>
       </div>
       <button type="submit" id="submit">Estimate price</button>
     </form>
 
     <section id="result" hidden>
-      <p class="label">Estimated price</p>
+      <p class="label">Estimated price <span id="result-country"></span></p>
       <p class="price" id="price"></p>
       <p class="range" id="range"></p>
-      <p class="note">80% of similar cars in our test data sold within this range.
-        Model version <span id="version"></span>.</p>
+      <p class="range" id="millions"></p>
+      <p class="note">80% of similar cars in our test data sold within this range. This is an
+        estimate, not a valuation. Model version <span id="version"></span>.</p>
     </section>
     <p id="error" class="error" hidden></p>
 
-    <footer>Built with scikit-learn, FastAPI and Supabase · <a href="https://github.com/YOUR_USERNAME/used-car-predictor-dz">Source</a></footer>
+    <footer>Built with scikit-learn, FastAPI and vanilla JS · <a href="https://github.com/YOUR_USERNAME/used-car-predictor-dz">Source</a></footer>
   </main>
   <script src="app.js"></script>
 </body>

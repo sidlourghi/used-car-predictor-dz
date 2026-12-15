@@ -33,23 +33,84 @@ A finished simple project beats an unfinished ambitious one.
          → "no"), and three sites are technically unreachable. No Algeria-specific public dataset exists
          either (checked Kaggle, Hugging Face, GitHub). **Paused — waiting on a real dataset from the
          project owner before continuing cleaning/EDA/modeling.**
-2. **Inspect pages (2 h)**
-   - [ ] Open a listing page, right-click → Inspect. Is the data in the HTML (BeautifulSoup works)
-         or loaded by JavaScript (HTML is almost empty)?
-   - [ ] Identify fields: brand, model, year, mileage, fuel, gearbox, engine, price, wilaya, date.
-3. **Write the parser (4 h)**
-   - [ ] Fill the CSS selectors in `scraper/parse.py`; test on 3 saved pages first.
-   - [ ] Run `scraper/scrape.py` on a small batch (20 pages), check the CSV by eye.
-4. **Collect (spread over the week, runs in background)**
-   - [ ] Scrape politely (≥ 3 s delay). Stop at ~5,000 listings — more is not needed.
+2. **Inspect pages (2 h)** — **N/A**: every candidate source was rejected on legal/technical
+   grounds before reaching this step (see item 1's result). Nothing to inspect without a source.
+3. **Write the parser (4 h)** — **N/A**, same reason as above.
+4. **Collect (spread over the week, runs in background)** — **N/A**, same reason as above.
 5. **Fallback in parallel (1 h)**
-   - [ ] Download a Kaggle used-car dataset anyway (search "used cars price"). Keep it ready.
+   - [x] Download a Kaggle used-car dataset anyway (search "used cars price"). Keep it ready.
+         (CarDekho/India, ODbL-licensed, via public GitHub mirror — see `docs/data_sources.md`.
+         **Approved by project owner 2026-12-08** as the active reference dataset.)
 
 **If stuck:** site is JavaScript-only, forbidden, or blocks you → use the Kaggle dataset as the main
 dataset and add a small hand-collected Algerian sample (100–200 listings typed into a Google Sheet
 from public listings) as a "local test set". This is still a strong, honest story.
 
 **Deliverable:** raw CSV + DATA_CARD section "Sources & legal check". Commit (without raw data).
+
+---
+
+## Week 1.5 — CarDekho reference pipeline, dataset/model versioning (done 2026-12-08)
+
+Not in the original plan — added because the Algerian-data blocker above needed a way to prove
+the rest of the app without stalling, and because retraining on a *future* real dataset needed to
+not mean rebuilding anything.
+
+- [x] `src/data/` — reusable schema (`schema.py`), column auto-mapping (`mapping.py`), generic
+      validation + report (`validate.py`), CarDekho-specific adapter (`sources/cardekho.py`).
+- [x] Dataset registry (`data/datasets/registry.json`) + CLI: `scripts/add_dataset.py`,
+      `scripts/activate_dataset.py` (archive-not-delete, requires `--confirm`).
+- [x] `src/train.py --dataset-id <id>` — trains a candidate model + metrics, without touching the
+      active `models/model.joblib`. `scripts/activate_model.py` promotes/rolls back a model
+      (requires `--confirm`, archives the previous one).
+- [x] CarDekho cleaned (3,091 valid rows / 3,401), trained (Random Forest, R²=0.72, MAPE=21.3%,
+      80% interval coverage 62%), and activated as the live model.
+- [x] API: `/model-info`, `/datasets`, and a startup currency/country guard (`/health` reports
+      `"status": "error"` and `/predict` refuses to serve if the model and the registry's active
+      dataset ever disagree on country/currency) — tested live by rolling back to a mismatched
+      model and confirming it was blocked, then rolling forward again.
+- [x] Frontend: `datasets.html` (read-only dataset/model status page), prediction page now shows
+      country/currency and a disclaimer banner, hides `wilaya` when the active dataset has none.
+- [x] Upload-via-HTTP, auth-protected training endpoints, interactive column-mapping UI — initially
+      cut (CLI scripts + a read-only status page instead); **built in Week 1.6 below** after the
+      project owner explicitly requested it, with the token guard that made the original cut
+      unnecessary.
+
+---
+
+## Week 1.6 — Add Dataset page, English-only pass (done 2026-12-08)
+
+Explicitly requested: a browser-based way to add a dataset from any country (not just CLI), and
+an audit to remove any non-English interface text.
+
+- [x] `src/data/ingest.py` (generic mapping + unit conversion + `finalize_dataset`, shared by the
+      CLI and the API — one ingestion path, not two), `src/data/staging.py` (upload wizard state),
+      `src/model_ops.py` (model activate/rollback, extracted so the CLI and API share it).
+      `scripts/add_dataset.py` gained `--source generic` for the same reason.
+- [x] `api/datasets.py` — `/datasets/upload` → `/map` → `/validate` → `/register` → `/activate`,
+      `/models/train`, `/models/activate`. All gated by `ADMIN_TOKEN` when set (open on localhost
+      by default, same convention as the Supabase key). File upload capped at 15 MB / 200k rows,
+      CSV-only, uuid-named on disk (never the client's filename), model activation restricted to
+      `models/candidates/` or `models/archive/` (blocks path traversal / arbitrary deserialization).
+- [x] `frontend/add-dataset.html` + `.js` — the wizard UI, reusing the existing visual style.
+      Fixed a real stored-XSS gap found while building it: `datasets.html` was interpolating
+      country/currency (now user-supplied) into `innerHTML` unescaped — added an `esc()` helper
+      and applied it on both status pages.
+- [x] Tested live end-to-end (not just unit tests): uploaded a France and a Germany CSV through
+      the actual HTTP endpoints, mapped a deliberately ambiguous combined "car_name" column,
+      validated, registered, activated, trained, activated the trained model, confirmed `/predict`
+      served correct EUR/Germany numbers, then rolled back to CarDekho and confirmed recovery.
+      Found and fixed a real bug this way: 5-fold CV crashed (and was mis-reported as 404) on a
+      5-row test upload — added a minimum-rows check and fixed the error-code mapping.
+      10 new automated tests added (`tests/test_add_dataset.py`), 41/41 passing.
+- [x] English-only audit: grepped the frontend for French/Arabic text, replaced the French
+      "Combien ma voiture ?" title throughout (frontend, README) with "Used-Car Price Predictor".
+      Technical field names (`wilaya`) kept but labelled in English ("Wilaya (province)").
+- [ ] Browser automation (Playwright MCP) was requested for testing this page — confirmed
+      unavailable in this environment (checked the tool list, not assumed) both before and after
+      building the feature. Tested instead via the live API endpoints the JS calls, static-serving
+      + Node syntax checks, and manual trace of the JS against real API responses. This is a real
+      gap: nobody has clicked through this page in an actual browser.
 
 ---
 

@@ -1,0 +1,217 @@
+USED-CAR PRICE PREDICTOR (ALGERIA) — HOW IT WAS BUILT, HOW TO RUN IT, HOW TO ADD DATA
+======================================================================================
+Last updated: 2026-12-08 (Add Dataset web page + English-only pass)
+
+------------------------------------------------------------------------------
+1. WHAT THIS PROJECT IS
+------------------------------------------------------------------------------
+An end-to-end ML app that estimates a used-car price range. Data is loaded and
+validated, cleaned, used to train and compare regression models, and served
+through a FastAPI backend to a plain HTML/CSS/JS frontend. Datasets and models
+are versioned (not overwritten), so a new dataset can be added and the model
+retrained without rebuilding anything.
+
+Current real state (read this before demoing it): no real Algerian car-listing
+data exists yet (every candidate source was legally rejected — see
+docs/data_sources.md). The app currently runs on CarDekho (India, INR) as an
+approved stand-in reference dataset, so every price it shows is in INR for the
+Indian market, not DZD, not Algeria. This is labelled everywhere in the app
+(API response, frontend banner, /model-info).
+
+------------------------------------------------------------------------------
+2. TOOLS / TECH USED TO BUILD IT
+------------------------------------------------------------------------------
+Language / runtime:
+  - Python 3.12 (virtualenv in .venv/)
+  - Node (used only to syntax-check frontend JS during testing, not required
+    to run the app)
+
+Python libraries (see requirements.txt):
+  - pandas, numpy            data handling
+  - scikit-learn             Ridge, RandomForest, HistGradientBoostingRegressor
+                             (incl. quantile loss for the prediction interval)
+  - joblib                   saving/loading trained model pipelines
+  - fastapi, uvicorn, pydantic   the API
+  - python-multipart          required by FastAPI for file uploads (Add Dataset page)
+  - python-dotenv             .env loading (Supabase keys)
+  - requests                  Supabase REST calls, robots.txt checks
+  - beautifulsoup4             HTML parsing (scraper/, currently unused — no
+                             site was legally scrapable, see docs/data_sources.md)
+  - pytest                    test suite (41 tests)
+  - matplotlib, jupyter       notebooks/ (EDA only, not required to run the app)
+
+Frontend: plain HTML + CSS + vanilla JavaScript (fetch API). No framework.
+
+Database: Supabase (Postgres), used only to log predictions via REST from the
+API. Optional — the app runs fine without it configured (logged: false).
+
+No Docker, no React, no MLflow, no deep learning — deliberately kept simple
+(see CLAUDE.md section 3).
+
+Browser testing tool Playwright MCP was requested but is NOT installed in this
+environment — confirmed by checking the tool list, not assumed. Frontend was
+tested via static file serving + curl + a JS syntax check + manual
+cross-checking against real API responses, not a real browser.
+
+------------------------------------------------------------------------------
+3. HOW TO LAUNCH IT NEXT TIME
+------------------------------------------------------------------------------
+From the repo root (the directory containing this file):
+
+  source .venv/bin/activate          (Windows: .venv\Scripts\activate)
+  pip install -r requirements.txt    (only if dependencies changed)
+
+  uvicorn api.main:app --reload
+      -> API at http://127.0.0.1:8000  (interactive docs at /docs)
+
+  (in a second terminal, same repo root)
+  python -m http.server 5500 -d frontend
+      -> frontend at http://127.0.0.1:5500
+         -> prediction page:        http://127.0.0.1:5500/index.html
+         -> dataset/model status:   http://127.0.0.1:5500/datasets.html
+         -> add a dataset (web UI): http://127.0.0.1:5500/add-dataset.html
+
+  pytest -q
+      -> runs all 41 tests (price/mileage parsing, data validation, API
+         contract, Add Dataset upload/map/validate/register/train workflow)
+
+Nothing needs to be retrained to just "run" the app — models/model.joblib is
+already the active, trained model. Training is only needed when adding or
+switching datasets (section 4).
+
+Supabase logging (optional): copy .env.example to .env and fill SUPABASE_URL
+and SUPABASE_SERVICE_KEY. Without it, predictions still work, just aren't logged.
+
+------------------------------------------------------------------------------
+4. HOW TO ADD A NEW DATASET (e.g. a real Algerian dataset)
+------------------------------------------------------------------------------
+Datasets and models go through one safe workflow, never a direct file swap:
+
+  Dataset -> Validation -> Training -> Evaluation -> Candidate Model
+           -> Activation -> Rollback if needed
+
+EASIEST WAY — the "Add Dataset" page in the browser:
+
+  http://127.0.0.1:5500/add-dataset.html
+
+  Upload any CSV, from any country/currency. It walks through: upload with
+  metadata (name, country, currency, price column, mileage unit, source,
+  license) -> preview + column mapping (auto-suggested, but anything
+  ambiguous is left for you to map by hand, e.g. a combined "car_name"
+  column can be marked "brand + model combined" and gets split
+  automatically) -> validation report -> register -> activate dataset ->
+  train a candidate model -> compare metrics -> activate the model.
+  Every step is a real call to the same backend functions the CLI below
+  uses — nothing is duplicated. If ADMIN_TOKEN is set (see section 6), the
+  page itself doesn't send it — use the CLI, curl, or the API docs at
+  /docs with the X-Admin-Token header instead when that's configured.
+
+OR FROM THE TERMINAL:
+
+Step 1 — Add the dataset (validates, cleans, registers as a CANDIDATE —
+this does NOT make it active, nothing changes for current users yet):
+
+  For a real Algerian CSV in the format of data/templates/algerian_cars_template.csv
+  (columns: brand, model, year, mileage, fuel, gearbox, engine, price, wilaya,
+  listing_date), reusing the existing Algeria-specific cleaning logic:
+
+    python scripts/add_dataset.py --source algeria --id algeria_v1 \
+        --raw path/to/your_raw_file.csv \
+        --out data/processed/listings_clean.csv
+
+  For another CarDekho-shaped CSV (not usually needed — one copy is already in
+  the repo):
+
+    python scripts/add_dataset.py --source cardekho --id cardekho_v2 \
+        --raw path/to/file.csv --out data/processed/reference_foreign/cardekho_v2_clean.csv
+
+  This prints how many rows were valid/dropped/duplicated and writes a JSON
+  validation report next to the cleaned CSV. If it reports errors (e.g. missing
+  required columns), nothing is registered — fix the input and re-run.
+
+Step 2 — Train a candidate model on it (does NOT touch the currently active
+model.joblib; saved separately under models/candidates/):
+
+    python -m src.train --dataset-id algeria_v1
+
+  Read the printed model comparison and the 80% interval coverage before
+  continuing.
+
+Step 3 — Activate the dataset (archives the previous active one, never
+deletes it; requires --confirm):
+
+    python scripts/activate_dataset.py --id algeria_v1 --confirm
+
+Step 4 — Activate the candidate model (prints old-vs-new metrics first;
+archives the previous model.joblib to models/archive/; requires --confirm):
+
+    python scripts/activate_model.py --model models/candidates/algeria_v1_<timestamp>.joblib --confirm
+
+  Then restart the API (uvicorn) so it loads the new model.
+
+Step 5 (if something is wrong) — Roll back. Same command, pointed at the
+archived file instead of a new candidate:
+
+    python scripts/activate_model.py --model models/archive/model_<old>.joblib --confirm
+    python scripts/activate_dataset.py --id <old-dataset-id> --confirm
+
+Safety net: the API refuses to serve /predict if the active model's
+country/currency ever disagrees with the registry's active dataset
+(GET /health returns "status": "error" with the reason in that case). This is
+what stops an INR-trained model from ever being served labelled as DZD.
+
+Check the result any time at:
+  GET http://127.0.0.1:8000/model-info     (active model's metadata + metrics)
+  GET http://127.0.0.1:8000/datasets        (full dataset registry)
+  http://127.0.0.1:5500/datasets.html       (same info, in the browser)
+
+------------------------------------------------------------------------------
+5. BEFORE EXPOSING THIS BEYOND LOCALHOST
+------------------------------------------------------------------------------
+Set the ADMIN_TOKEN environment variable (e.g. in .env, or your host's env
+var settings). Once set, every dataset/model-management endpoint
+(/datasets/upload, /map, /validate, /register, /activate, /models/train,
+/models/activate) requires a header "X-Admin-Token: <the value>" or it
+returns 401. /health, /options, /predict, /model-info and /datasets
+(read-only) are unaffected and stay open. Unset (the local default), these
+endpoints are open — fine on your own machine, not fine on the internet.
+The add-dataset.html page itself does not send this header, so with
+ADMIN_TOKEN set you'd drive those steps via curl or /docs instead.
+
+------------------------------------------------------------------------------
+6. WHERE THINGS LIVE (quick map)
+------------------------------------------------------------------------------
+  src/data/schema.py        standard column names + accepted aliases
+  src/data/mapping.py       renames raw columns to the standard schema;
+                            splits a combined "Brand Model" column
+  src/data/validate.py      generic checks: required cols, ranges, duplicates
+  src/data/ingest.py         generic mapping + unit conversion for any
+                            uploaded CSV, and finalize_dataset() (write +
+                            register) shared by the CLI and the API
+  src/data/staging.py        holds an in-progress upload between the Add
+                            Dataset page's steps (upload -> map -> ...)
+  src/data/sources/         one file per dataset source needing custom parsing
+                            (unit conversion, combined fields) — e.g. cardekho.py
+  src/data/registry.py      reads/writes data/datasets/registry.json
+  src/model_ops.py           promote/roll back the active model, shared by
+                            the CLI and the API
+  src/clean.py               Algeria-specific price/mileage/fuel parsing (reused
+                            by add_dataset.py --source algeria, unchanged)
+  src/features.py            build_features() — the one place feature logic
+                            lives; shared by training and the API
+  src/train.py                model training + comparison + saving
+  scripts/add_dataset.py     CLI: validate + clean + register a candidate dataset
+  scripts/activate_dataset.py CLI: switch the active dataset
+  scripts/activate_model.py   CLI: switch/roll back the active model
+  api/main.py                 FastAPI app (/health, /options, /predict,
+                            /model-info, /datasets)
+  api/datasets.py              Add Dataset page's endpoints (upload through
+                            model activation), admin-token gated
+  frontend/                   index.html (predictor), datasets.html (status
+                            page), add-dataset.html + .js (the upload wizard)
+  data/datasets/registry.json  the single source of truth for which dataset
+                            is active vs archived
+  docs/data_sources.md        full legal/technical comparison of every source
+                            investigated for Algerian data
+  PLAN.md                     week-by-week progress, source of truth for what's
+                            done

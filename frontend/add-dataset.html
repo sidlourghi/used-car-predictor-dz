@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Dataset</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card wide">
+    <header>
+      <h1>Add Dataset</h1>
+      <p class="sub">Add a vehicle dataset from any country and, optionally, make it the active one.
+        Nothing here changes anything until you explicitly confirm each step.</p>
+      <nav class="tabs"><a href="index.html">Estimate</a><a href="datasets.html">Dataset &amp; Model</a><a href="add-dataset.html" class="active">Add Dataset</a></nav>
+    </header>
+
+    <ol class="steps" id="steps">
+      <li id="step-1" class="active">1. Upload</li>
+      <li id="step-2">2. Map Columns</li>
+      <li id="step-3">3. Validate</li>
+      <li id="step-4">4. Register</li>
+      <li id="step-5">5. Activate &amp; Train</li>
+    </ol>
+
+    <p id="error" class="error" hidden></p>
+
+    <!-- Step 1: upload + metadata -->
+    <section id="section-upload">
+      <h2>1. Upload a CSV file</h2>
+      <form id="upload-form">
+        <label>CSV file
+          <input type="file" id="file" accept=".csv" required />
+        </label>
+        <div class="row">
+          <label>Dataset name <input id="name" required maxlength="200" placeholder="e.g. France Used Cars 2026" /></label>
+          <label>Country of origin <input id="country" required maxlength="100" placeholder="e.g. France" /></label>
+        </div>
+        <div class="row">
+          <label>Currency <input id="currency" required maxlength="10" placeholder="e.g. EUR" /></label>
+          <label>Mileage unit
+            <select id="mileage_unit"><option value="km">Kilometers (km)</option><option value="miles">Miles</option></select>
+          </label>
+        </div>
+        <div class="row">
+          <label>Price column name (optional)
+            <input id="price_column" placeholder="exact column name, if known" />
+          </label>
+          <label>Source (optional) <input id="source" maxlength="300" placeholder="e.g. Kaggle dataset link" /></label>
+        </div>
+        <div class="row">
+          <label>License (optional) <input id="license" maxlength="200" placeholder="e.g. ODbL v1.0" /></label>
+          <label>Description (optional) <input id="description" maxlength="2000" /></label>
+        </div>
+        <button type="submit" id="upload-btn">Upload</button>
+      </form>
+    </section>
+
+    <!-- Step 2: preview + column mapping -->
+    <section id="section-mapping" hidden>
+      <h2>2. Preview &amp; map columns</h2>
+      <p class="note">Map each detected column to a field in the standard schema. Columns the system
+        could not map with confidence are marked <strong>needs mapping</strong> — nothing is guessed silently.</p>
+      <div class="table-scroll"><table id="preview-table"><thead></thead><tbody></tbody></table></div>
+      <table id="mapping-table">
+        <thead><tr><th>Detected column</th><th>Maps to</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p id="missing-required" class="banner banner-warning" hidden></p>
+      <button type="button" id="confirm-mapping-btn">Confirm mapping</button>
+    </section>
+
+    <!-- Step 3: validation report -->
+    <section id="section-validate" hidden>
+      <h2>3. Validation report</h2>
+      <table id="report-table"><tbody></tbody></table>
+      <div id="report-messages"></div>
+      <button type="button" id="register-btn" disabled>Register dataset</button>
+    </section>
+
+    <!-- Step 4+5: register result, activate, train -->
+    <section id="section-register" hidden>
+      <h2>4. Registered</h2>
+      <p id="register-summary"></p>
+
+      <h2>5. Activate this dataset</h2>
+      <p class="note">Activating a dataset does not train or switch the live model by itself — do that below.</p>
+      <label class="checkbox"><input type="checkbox" id="confirm-activate-dataset" /> I confirm I want to activate this dataset.</label>
+      <button type="button" id="activate-dataset-btn">Activate dataset</button>
+      <p id="activate-dataset-result"></p>
+
+      <h2>Train a candidate model</h2>
+      <button type="button" id="train-btn" disabled>Train model on this dataset</button>
+      <div id="train-result"></div>
+
+      <h2>Activate the trained model</h2>
+      <p class="note">Compares the candidate against the currently active model before switching.
+        The previous model is archived, never deleted — roll back any time from the terminal
+        (see README, "Dataset &amp; model workflow").</p>
+      <label class="checkbox"><input type="checkbox" id="confirm-activate-model" disabled /> I confirm I want to activate this model.</label>
+      <button type="button" id="activate-model-btn" disabled>Activate model</button>
+      <div id="activate-model-result"></div>
+    </section>
+
+    <footer>Uses <code>POST /datasets/upload</code>, <code>/map</code>, <code>/validate</code>,
+      <code>/register</code>, <code>/activate</code>, and <code>POST /models/train</code>,
+      <code>/models/activate</code>.</footer>
+  </main>
+  <script src="add-dataset.js"></script>
+</body>
+</html>

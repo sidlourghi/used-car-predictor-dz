@@ -1,29 +1,20 @@
-# Data Card
+# Data Card — Algerian dataset (pending)
+
+> This file documents the **real Algerian dataset** (still pending — see status below). The
+> dataset currently used to prove the pipeline end-to-end is a different, foreign reference
+> dataset, documented separately in [`data/DATA_CARD.md`](../data/DATA_CARD.md) — don't confuse
+> the two. The full source-by-source comparison (both Algerian candidates and the foreign
+> reference options) lives in [`docs/data_sources.md`](data_sources.md); this section is kept
+> short to avoid two copies of the same table drifting apart.
 
 ## 1. Sources and legal check
-One row per source considered, including rejected ones. Rule: "unclear" counts as "no".
 
-| Source (site) | ToS allows automated collection? | robots.txt allows path? | Decision | Date checked |
-|---------------|----------------------------------|-------------------------|----------|--------------|
-| [ouedkniss.com](https://www.ouedkniss.com) — largest Algerian classifieds site | **no** — Art. 9 of their Terms explicitly prohibits "reuse or extraction of all or part of the content or service" without prior written authorization from SARL OUEDKNISS | yes (`Allow: /`) | reject | 2026-12-07 |
-| [caralgeria.com](https://caralgeria.com) | unclear — Terms & Conditions page is unfilled Lorem-ipsum placeholder text, no real policy | yes (no relevant `Disallow`) | reject | 2026-12-07 |
-| [keurosti.info](https://keurosti.info) | unclear — CGU covers IP over the platform's own design/code, silent on scraping/automated access | yes (`Allow: /`) | reject | 2026-12-07 |
-| [elmarkez.com](https://www.elmarkez.com) | no — robots.txt carries an explicit `Content-Signal: ai-train=no` (training an ML model on the extracted data falls under this) | partially (general `Allow: /`, but AI-use signal governs) | reject | 2026-12-07 |
-| [mehwari.com](https://mehwari.com) | no — same explicit `Content-Signal: ai-train=no` as elmarkez.com | partially | reject | 2026-12-07 |
-| [tonobiles.com](https://tonobiles.com) | n/a | can't even reach robots.txt — site is behind a Vercel JS bot-challenge, blocks non-browser clients outright | reject (technical) | 2026-12-07 |
-| [weshcardz.com](https://weshcardz.com) | n/a | n/a | reject (technical — expired SSL certificate, site unreliable) | 2026-12-07 |
-| [sayaratdz.com](https://www.sayaratdz.com) | n/a | n/a | reject (technical — domain does not resolve) | 2026-12-07 |
-| Kaggle fallback: _dataset name + link + license_ | n/a | n/a | **pending — see note below** | |
-
-**Conclusion:** every real Algerian car-listing source checked either explicitly forbids automated
-extraction (Ouedkniss), carries an explicit no-AI-training signal (ElMarkez, Mehwari), has no real
-ToS to rely on (CarAlgeria, Keurosti — "unclear" → treated as "no" per our own rule), or is technically
-unreachable (Tonobiles, Weshcardz, SayaratDZ). This matches PLAN.md Week 1's anticipated "if stuck"
-case. **Decision: do not scrape. Use the Kaggle fallback + optionally a small hand-collected sample**,
-as PLAN.md already recommends for exactly this situation.
-
-**Blocker:** downloading a Kaggle dataset requires a Kaggle account + API token, which this
-environment does not have configured. Needs a decision from the project owner — see chat.
+**Status: no legally usable Algerian source yet.** Every Algerian site checked (Ouedkniss,
+CarAlgeria, Keurosti, ElMarkez, Mehwari, Tonobiles, Weshcardz, SayaratDZ) was rejected for a
+specific, documented reason — see `docs/data_sources.md` for the full table. Ouedkniss is the
+one with a real path forward: a written-authorization request has been drafted in
+`docs/ouedkniss_authorization_request.md` for the project owner to send. Rule for this project:
+"unclear" ToS language counts as "no".
 
 ## 2. Collection
 - Period: _from – to_

@@ -8,7 +8,52 @@ __pycache__/
 # data and artifacts
 data/raw/*
 !data/raw/.gitkeep
+# CarDekho (India) is a real, ODbL-licensed reference dataset — meant to be committed,
+# unlike the Algeria-shaped raw/processed files above (scraped/synthetic, never committed).
+!data/raw/reference_foreign/
 data/processed/*
 !data/processed/.gitkeep
+!data/processed/reference_foreign/
+# Uploaded datasets (Add Dataset page): in-progress staging and whatever a user
+# actually uploads may contain data nobody has reviewed for redistribution —
+# never committed by default, unlike the vetted reference_foreign/ exception above.
+data/uploads/
+data/raw/uploads/
+data/processed/uploads/
+
 # models/model.joblib IS committed (≈5 MB, compressed) so the API host can load it.
 # Never commit a model trained on the synthetic data — retrain on real data first.
+# Candidates and archived versions are intermediate working files, not the one active artifact.
+models/candidates/
+models/archive/
+reports/candidates/
+# Claude Code
+.claude/
+.claude.json
+CLAUDE.md
+**/CLAUDE.md
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+
+# Build files
+dist/
+build/
+.next/
+out/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/

@@ -1,0 +1,16 @@
+{
+  "active": "cardekho_v1",
+  "datasets": {
+    "cardekho_v1": {
+      "source": "cardekho",
+      "country": "India",
+      "currency": "INR",
+      "raw_path": "data/raw/reference_foreign/car_details_v3.csv",
+      "processed_path": "data/processed/reference_foreign/cardekho_clean.csv",
+      "report_path": "data/processed/reference_foreign/cardekho_clean_validation_report.json",
+      "n_rows": 3091,
+      "added_at": "2026-12-08T18:26:00.638608+00:00",
+      "status": "active"
+    }
+  }
+}
