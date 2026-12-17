@@ -149,7 +149,7 @@ an audit to remove any non-English interface text.
    - [ ] Raw quantile models often **under-cover** (on the synthetic data you'll see ~67%). If yours does,
          add *conformalized quantile regression*: hold out 20% of the training set, measure how far
          real prices fall outside the interval there, and widen the interval by that amount
-         (~20 lines of code; a great interview talking point). Ask Claude in "teach mode".
+         (~20 lines of code; a great interview talking point).
 4. **Error analysis (3 h)** — `notebooks/02_errors.ipynb`
    - [ ] Where is the model worst? (rare brands, very old cars, luxury cars, specific wilayas)
    - [ ] Fill `docs/MODEL_REPORT.md` with the table from `reports/` and these findings.
