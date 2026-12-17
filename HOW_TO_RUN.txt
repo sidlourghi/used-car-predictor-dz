@@ -46,7 +46,7 @@ Database: Supabase (Postgres), used only to log predictions via REST from the
 API. Optional — the app runs fine without it configured (logged: false).
 
 No Docker, no React, no MLflow, no deep learning — deliberately kept simple
-(see CLAUDE.md section 3).
+(deliberate scope choice, see PLAN.md).
 
 Browser testing tool Playwright MCP was requested but is NOT installed in this
 environment — confirmed by checking the tool list, not assumed. Frontend was
