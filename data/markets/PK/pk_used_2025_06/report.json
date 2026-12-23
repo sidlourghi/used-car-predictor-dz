@@ -1,0 +1,128 @@
+{
+ "steps": [
+  {
+   "step": "rows in the raw extract",
+   "rows": 2938
+  },
+  {
+   "step": "used cars, local currency",
+   "rows": 2938
+  },
+  {
+   "step": "has brand, model, year and price",
+   "rows": 2892
+  },
+  {
+   "step": "plausible year, price and mileage",
+   "rows": 2851
+  },
+  {
+   "step": "brand-new cars removed (under 100 km)",
+   "rows": 2823
+  },
+  {
+   "step": "identical ads removed",
+   "rows": 2818
+  },
+  {
+   "step": "same car at another price removed",
+   "rows": 2817
+  },
+  {
+   "step": "car models with at least 10 ads",
+   "rows": 2432
+  }
+ ],
+ "rows_before_cap": 2817,
+ "unparsed_values": {
+  "body_type": {
+   "rows": 8,
+   "top_values": {
+    "Mini Vehicles": 5,
+    "Single Cabin": 3
+   }
+  }
+ },
+ "labels": {},
+ "quality": {
+  "passed": false,
+  "max_age_months": 36,
+  "checks": [
+   {
+    "check": "licence",
+    "passed": true,
+    "value": "MIT",
+    "required": "a reviewed licence that allows derivatives"
+   },
+   {
+    "check": "rows",
+    "passed": true,
+    "value": 2432,
+    "required": ">= 1000"
+   },
+   {
+    "check": "brands",
+    "passed": true,
+    "value": 14,
+    "required": ">= 10"
+   },
+   {
+    "check": "top3_brand_share",
+    "passed": false,
+    "value": 0.823,
+    "required": "<= 0.65"
+   },
+   {
+    "check": "mileage_coverage",
+    "passed": true,
+    "value": 0.989,
+    "required": ">= 0.8"
+   },
+   {
+    "check": "price_rises_with_year",
+    "passed": true,
+    "value": 0.884,
+    "required": ">= 0.4"
+   },
+   {
+    "check": "price_falls_with_mileage",
+    "passed": true,
+    "value": -0.643,
+    "required": "<= -0.1"
+   },
+   {
+    "check": "freshness_months",
+    "passed": true,
+    "value": 17,
+    "required": "< 36"
+   }
+  ]
+ },
+ "price_quantiles": {
+  "0.05": 757750.0,
+  "0.25": 1800000.0,
+  "0.5": 2987500.0,
+  "0.75": 4750000.0,
+  "0.95": 9372499.99999999
+ },
+ "missing_share": {
+  "trim": 1.0,
+  "mileage_km": 0.011,
+  "engine_cc": 0.001,
+  "power_hp": 1.0,
+  "body_type": 0.059,
+  "region": 1.0
+ },
+ "top_brands": {
+  "toyota": 0.312,
+  "suzuki": 0.309,
+  "honda": 0.202,
+  "daihatsu": 0.051,
+  "kia": 0.029,
+  "hyundai": 0.023,
+  "nissan": 0.022,
+  "mitsubishi": 0.013,
+  "mercedes-benz": 0.01,
+  "mg": 0.009
+ }
+}

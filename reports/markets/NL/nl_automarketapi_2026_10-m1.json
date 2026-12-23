@@ -1,0 +1,342 @@
+{
+ "model_id": "nl_automarketapi_2026_10-m1",
+ "country": "NL",
+ "currency": "EUR",
+ "dataset_id": "nl_automarketapi_2026_10",
+ "dataset_version": "2026-10",
+ "trained_at": "2026-12-23T21:12:30+00:00",
+ "algorithm": "hist_gb_large",
+ "fields": [
+  "fuel",
+  "gearbox",
+  "power_hp"
+ ],
+ "features": [
+  "brand",
+  "brand_model",
+  "age",
+  "log_km",
+  "km_per_year",
+  "km_missing",
+  "fuel",
+  "gearbox",
+  "power_hp"
+ ],
+ "rows": {
+  "total": 99000,
+  "train": 79200,
+  "used_for_fitting": 78791,
+  "calibration": 15840,
+  "test": 19800
+ },
+ "comparison": [
+  {
+   "model": "baseline_median",
+   "cv_mae_log": null,
+   "mae": 7900.93,
+   "rmse": 13307.8,
+   "mape_pct": 33.29,
+   "median_ape_pct": 23.11,
+   "r2": 0.694,
+   "r2_log": 0.6099
+  },
+  {
+   "model": "ridge",
+   "cv_mae_log": 0.1466,
+   "mae": 4284.48,
+   "rmse": 8885.64,
+   "mape_pct": 15.42,
+   "median_ape_pct": 11.47,
+   "r2": 0.8636,
+   "r2_log": 0.8939
+  },
+  {
+   "model": "random_forest",
+   "cv_mae_log": 0.1026,
+   "mae": 2850.53,
+   "rmse": 6261.86,
+   "mape_pct": 10.5,
+   "median_ape_pct": 7.6,
+   "r2": 0.9322,
+   "r2_log": 0.9438
+  },
+  {
+   "model": "hist_gb",
+   "cv_mae_log": 0.0993,
+   "mae": 2750.65,
+   "rmse": 5761.45,
+   "mape_pct": 10.13,
+   "median_ape_pct": 7.34,
+   "r2": 0.9426,
+   "r2_log": 0.9476
+  },
+  {
+   "model": "hist_gb_large",
+   "cv_mae_log": 0.0953,
+   "mae": 2616.04,
+   "rmse": 5520.92,
+   "mape_pct": 9.71,
+   "median_ape_pct": 6.93,
+   "r2": 0.9473,
+   "r2_log": 0.9507
+  }
+ ],
+ "metrics": {
+  "mae": 2616.04,
+  "rmse": 5520.92,
+  "mape_pct": 9.71,
+  "median_ape_pct": 6.93,
+  "r2": 0.9473,
+  "r2_log": 0.9507
+ },
+ "interval": {
+  "target": 0.8,
+  "coverage_test": 0.8012,
+  "conformal_offset_log": 0.0083,
+  "median_width_pct": 29.9
+ },
+ "essentials": {
+  "mae": 3323.83,
+  "median_ape_pct": 8.22,
+  "coverage_test": 0.8024,
+  "median_width_pct": 35.2
+ },
+ "error_distribution_pct": {
+  "p5": -18.3,
+  "p25": -6.5,
+  "p50": 0.3,
+  "p75": 7.4,
+  "p95": 22.1
+ },
+ "segments": {
+  "price": [
+   {
+    "group": "cheapest quarter",
+    "rows": 5046,
+    "median_ape_pct": 8.5,
+    "mae": 1222.14,
+    "coverage": 0.79
+   },
+   {
+    "group": "2nd quarter",
+    "rows": 4857,
+    "median_ape_pct": 6.5,
+    "mae": 1607.05,
+    "coverage": 0.808
+   },
+   {
+    "group": "3rd quarter",
+    "rows": 4955,
+    "median_ape_pct": 6.2,
+    "mae": 2188.07,
+    "coverage": 0.818
+   },
+   {
+    "group": "dearest quarter",
+    "rows": 4942,
+    "median_ape_pct": 6.9,
+    "mae": 5460.0,
+    "coverage": 0.789
+   }
+  ],
+  "age": [
+   {
+    "group": "0-2 years",
+    "rows": 5190,
+    "median_ape_pct": 6.2,
+    "mae": 3743.18,
+    "coverage": 0.806
+   },
+   {
+    "group": "3-5",
+    "rows": 7053,
+    "median_ape_pct": 6.5,
+    "mae": 2442.46,
+    "coverage": 0.809
+   },
+   {
+    "group": "6-10",
+    "rows": 7557,
+    "median_ape_pct": 8.1,
+    "mae": 2003.94,
+    "coverage": 0.791
+   }
+  ],
+  "brand": [
+   {
+    "group": "volkswagen",
+    "rows": 2548,
+    "median_ape_pct": 7.2,
+    "mae": 2283.85,
+    "coverage": 0.819
+   },
+   {
+    "group": "mercedes-benz",
+    "rows": 1953,
+    "median_ape_pct": 8.1,
+    "mae": 4445.07,
+    "coverage": 0.807
+   },
+   {
+    "group": "ford",
+    "rows": 1491,
+    "median_ape_pct": 7.7,
+    "mae": 2084.08,
+    "coverage": 0.786
+   },
+   {
+    "group": "peugeot",
+    "rows": 1270,
+    "median_ape_pct": 7.0,
+    "mae": 1590.82,
+    "coverage": 0.813
+   },
+   {
+    "group": "bmw",
+    "rows": 1267,
+    "median_ape_pct": 7.4,
+    "mae": 4396.46,
+    "coverage": 0.803
+   },
+   {
+    "group": "renault",
+    "rows": 1246,
+    "median_ape_pct": 6.4,
+    "mae": 1740.37,
+    "coverage": 0.805
+   },
+   {
+    "group": "kia",
+    "rows": 1215,
+    "median_ape_pct": 5.9,
+    "mae": 1569.67,
+    "coverage": 0.792
+   },
+   {
+    "group": "volvo",
+    "rows": 1172,
+    "median_ape_pct": 5.5,
+    "mae": 2536.0,
+    "coverage": 0.788
+   },
+   {
+    "group": "opel",
+    "rows": 1083,
+    "median_ape_pct": 7.4,
+    "mae": 1657.23,
+    "coverage": 0.81
+   },
+   {
+    "group": "toyota",
+    "rows": 1027,
+    "median_ape_pct": 5.9,
+    "mae": 1874.73,
+    "coverage": 0.821
+   },
+   {
+    "group": "audi",
+    "rows": 879,
+    "median_ape_pct": 7.7,
+    "mae": 3998.77,
+    "coverage": 0.796
+   },
+   {
+    "group": "skoda",
+    "rows": 671,
+    "median_ape_pct": 6.3,
+    "mae": 1702.65,
+    "coverage": 0.826
+   }
+  ],
+  "fuel": [
+   {
+    "group": "diesel",
+    "rows": 2221,
+    "median_ape_pct": 12.9,
+    "mae": 3858.99,
+    "coverage": 0.778
+   },
+   {
+    "group": "electric",
+    "rows": 1821,
+    "median_ape_pct": 5.8,
+    "mae": 2806.21,
+    "coverage": 0.811
+   },
+   {
+    "group": "hybrid",
+    "rows": 5235,
+    "median_ape_pct": 6.1,
+    "mae": 2973.5,
+    "coverage": 0.809
+   },
+   {
+    "group": "lpg",
+    "rows": 32,
+    "median_ape_pct": 8.3,
+    "mae": 6153.51,
+    "coverage": 0.781
+   },
+   {
+    "group": "petrol",
+    "rows": 10453,
+    "median_ape_pct": 6.9,
+    "mae": 2127.07,
+    "coverage": 0.8
+   }
+  ]
+ },
+ "validation": {
+  "passed": true,
+  "checks": [
+   {
+    "check": "test_rows",
+    "passed": true,
+    "value": 19800,
+    "required": ">= 200"
+   },
+   {
+    "check": "mae_gain_vs_baseline",
+    "passed": true,
+    "value": 0.669,
+    "required": ">= 0.15"
+   },
+   {
+    "check": "r2_log",
+    "passed": true,
+    "value": 0.9507,
+    "required": ">= 0.75"
+   },
+   {
+    "check": "median_ape",
+    "passed": true,
+    "value": 0.0693,
+    "required": "<= 0.2"
+   },
+   {
+    "check": "interval_coverage",
+    "passed": true,
+    "value": 0.8012,
+    "required": "0.75 to 0.85"
+   },
+   {
+    "check": "artifact_mb",
+    "passed": true,
+    "value": 2.9,
+    "required": "<= 40"
+   },
+   {
+    "check": "essentials_median_ape",
+    "passed": true,
+    "value": 0.0822,
+    "required": "<= 0.2"
+   },
+   {
+    "check": "essentials_coverage",
+    "passed": true,
+    "value": 0.8024,
+    "required": "0.75 to 0.85"
+   }
+  ]
+ }
+}

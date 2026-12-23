@@ -1,5 +1,7 @@
 # Model Report
 
+> For the country models see [model-training-guide.md](model-training-guide.md). This page is the template for the original Algerian model.
+
 All numbers come from `reports/metrics.json` and `reports/model_comparison.csv` (model version: _…_).
 
 ## 1. Setup

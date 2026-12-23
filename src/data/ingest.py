@@ -60,7 +60,7 @@ def finalize_dataset(dataset_id: str, *, source: str, country: str, currency: st
 
     registry.add_dataset(
         dataset_id, source=source, country=country, currency=currency,
-        raw_path=str(raw_path.relative_to(ROOT)), processed_path=str(out_path.relative_to(ROOT)),
-        report_path=str(report_path.relative_to(ROOT)), n_rows=len(clean_df), extra=extra,
+        raw_path=raw_path.relative_to(ROOT).as_posix(), processed_path=out_path.relative_to(ROOT).as_posix(),
+        report_path=report_path.relative_to(ROOT).as_posix(), n_rows=len(clean_df), extra=extra,
     )
     return {"ok": True, "report": report, "report_path": report_path, "out_path": out_path}

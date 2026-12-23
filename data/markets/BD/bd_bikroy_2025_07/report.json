@@ -1,0 +1,190 @@
+{
+ "steps": [
+  {
+   "step": "rows in the raw extract",
+   "rows": 10042
+  },
+  {
+   "step": "used cars, local currency",
+   "rows": 9939
+  },
+  {
+   "step": "has brand, model, year and price",
+   "rows": 9939
+  },
+  {
+   "step": "plausible year, price and mileage",
+   "rows": 9914
+  },
+  {
+   "step": "brand-new cars removed (under 100 km)",
+   "rows": 9826
+  },
+  {
+   "step": "identical ads removed",
+   "rows": 9524
+  },
+  {
+   "step": "same car at another price removed",
+   "rows": 9356
+  },
+  {
+   "step": "car models with at least 10 ads",
+   "rows": 8977
+  }
+ ],
+ "rows_before_cap": 9356,
+ "unparsed_values": {
+  "fuel": {
+   "rows": 4,
+   "top_values": {
+    "Other fuel type": 4
+   }
+  },
+  "gearbox": {
+   "rows": 12,
+   "top_values": {
+    "Other transmission": 12
+   }
+  }
+ },
+ "labels": {
+  "model": {
+   "5 series": "5 Series",
+   "accord": "Accord",
+   "allion": "Allion",
+   "alphard": "Alphard",
+   "aqua": "Aqua",
+   "axela": "Axela",
+   "axio": "Axio",
+   "bluebird": "Bluebird",
+   "c-hr": "C-HR",
+   "camry": "Camry",
+   "civic": "Civic",
+   "corolla": "Corolla",
+   "corolla cross": "Corolla Cross",
+   "cr-v": "CR-V",
+   "crown": "Crown",
+   "esquire": "Esquire",
+   "fielder": "Fielder",
+   "grace": "Grace",
+   "harrier": "Harrier",
+   "hiace": "Hiace",
+   "hilux": "Hilux",
+   "insight": "Insight",
+   "juke": "Juke",
+   "kluger": "Kluger",
+   "lancer": "Lancer",
+   "land cruiser": "Land Cruiser",
+   "noah": "Noah",
+   "other model": "Other Model",
+   "outlandar": "Outlandar",
+   "pajero": "Pajero",
+   "prado": "Prado",
+   "premio": "Premio",
+   "prius": "Prius",
+   "probox": "Probox",
+   "raum": "Raum",
+   "rav4": "RAV4",
+   "rush": "Rush",
+   "rx": "RX",
+   "sienta": "Sienta",
+   "starlet": "Starlet",
+   "succeed": "Succeed",
+   "sunny": "Sunny",
+   "vezel": "Vezel",
+   "vitz": "Vitz",
+   "voxy": "Voxy",
+   "x-pander": "X-Pander",
+   "x-trail": "X-Trail",
+   "x5": "X5",
+   "yaris": "Yaris",
+   "yaris cross": "Yaris Cross"
+  },
+  "region": {
+   "chattogram": "Chattogram",
+   "dhaka": "Dhaka",
+   "khulna": "Khulna"
+  }
+ },
+ "quality": {
+  "passed": false,
+  "max_age_months": 36,
+  "checks": [
+   {
+    "check": "licence",
+    "passed": true,
+    "value": "MIT",
+    "required": "a reviewed licence that allows derivatives"
+   },
+   {
+    "check": "rows",
+    "passed": true,
+    "value": 8977,
+    "required": ">= 1000"
+   },
+   {
+    "check": "brands",
+    "passed": false,
+    "value": 8,
+    "required": ">= 10"
+   },
+   {
+    "check": "top3_brand_share",
+    "passed": false,
+    "value": 0.979,
+    "required": "<= 0.65"
+   },
+   {
+    "check": "mileage_coverage",
+    "passed": true,
+    "value": 1.0,
+    "required": ">= 0.8"
+   },
+   {
+    "check": "price_rises_with_year",
+    "passed": true,
+    "value": 0.718,
+    "required": ">= 0.4"
+   },
+   {
+    "check": "price_falls_with_mileage",
+    "passed": true,
+    "value": -0.443,
+    "required": "<= -0.1"
+   },
+   {
+    "check": "freshness_months",
+    "passed": true,
+    "value": 16,
+    "required": "< 36"
+   }
+  ]
+ },
+ "price_quantiles": {
+  "0.05": 1295000.0,
+  "0.25": 2540000.0,
+  "0.5": 3400000.0,
+  "0.75": 4280000.0,
+  "0.95": 7500000.0
+ },
+ "missing_share": {
+  "trim": 1.0,
+  "mileage_km": 0.0,
+  "fuel": 0.0,
+  "gearbox": 0.001,
+  "engine_cc": 0.0,
+  "power_hp": 1.0,
+  "body_type": 0.123
+ },
+ "top_brands": {
+  "toyota": 0.904,
+  "honda": 0.053,
+  "nissan": 0.022,
+  "mitsubishi": 0.01,
+  "lexus": 0.005,
+  "bmw": 0.004,
+  "proton": 0.001,
+  "mazda": 0.001
+ }
+}

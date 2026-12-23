@@ -1,0 +1,182 @@
+{
+ "steps": [
+  {
+   "step": "rows in the raw extract",
+   "rows": 3543
+  },
+  {
+   "step": "used cars, local currency",
+   "rows": 2651
+  },
+  {
+   "step": "has brand, model, year and price",
+   "rows": 2651
+  },
+  {
+   "step": "plausible year, price and mileage",
+   "rows": 2651
+  },
+  {
+   "step": "brand-new cars removed (under 100 km)",
+   "rows": 2651
+  },
+  {
+   "step": "identical ads removed",
+   "rows": 2581
+  },
+  {
+   "step": "same car at another price removed",
+   "rows": 2568
+  },
+  {
+   "step": "car models with at least 10 ads",
+   "rows": 2224
+  }
+ ],
+ "rows_before_cap": 2568,
+ "unparsed_values": {},
+ "labels": {
+  "model": {
+   "5 series": "5 Series",
+   "7 series": "7 Series",
+   "accent": "Accent",
+   "accord": "Accord",
+   "alsvin": "Alsvin",
+   "altima": "Altima",
+   "baleno": "Baleno",
+   "camry": "Camry",
+   "captiva": "Captiva",
+   "cerato": "Cerato",
+   "city": "City",
+   "corolla": "Corolla",
+   "creta": "Creta",
+   "cx3": "CX3",
+   "cx5": "CX5",
+   "cx9": "CX9",
+   "dzire": "Dzire",
+   "e": "E",
+   "elantra": "Elantra",
+   "emgrand": "Emgrand",
+   "es": "ES",
+   "fortuner": "Fortuner",
+   "grand cherokee": "Grand Cherokee",
+   "grand i10": "Grand i10",
+   "groove": "Groove",
+   "highlander": "Highlander",
+   "hilux": "Hilux",
+   "k5": "K5",
+   "kicks": "Kicks",
+   "kona": "Kona",
+   "l200": "L200",
+   "land cruiser": "Land Cruiser",
+   "lx": "LX",
+   "malibu": "Malibu",
+   "pajero": "Pajero",
+   "patrol": "Patrol",
+   "pegas": "Pegas",
+   "prado": "Prado",
+   "raize": "Raize",
+   "rav4": "RAV4",
+   "rush": "Rush",
+   "rx5": "RX5",
+   "santafe": "Santafe",
+   "seltos": "Seltos",
+   "sonata": "Sonata",
+   "sonet": "SONET",
+   "sportage": "Sportage",
+   "suburban": "Suburban",
+   "sunny": "Sunny",
+   "tahoe": "Tahoe",
+   "taurus": "Taurus",
+   "territory": "Territory",
+   "tucson": "Tucson",
+   "venue": "Venue",
+   "wrangler": "Wrangler",
+   "x series": "X Series",
+   "xtrail": "Xtrail",
+   "yaris": "Yaris",
+   "yukon": "Yukon",
+   "zs": "ZS"
+  }
+ },
+ "quality": {
+  "passed": true,
+  "max_age_months": 36,
+  "checks": [
+   {
+    "check": "licence",
+    "passed": true,
+    "value": "CC-BY-SA-4.0",
+    "required": "a reviewed licence that allows derivatives"
+   },
+   {
+    "check": "rows",
+    "passed": true,
+    "value": 2224,
+    "required": ">= 1000"
+   },
+   {
+    "check": "brands",
+    "passed": true,
+    "value": 18,
+    "required": ">= 10"
+   },
+   {
+    "check": "top3_brand_share",
+    "passed": true,
+    "value": 0.622,
+    "required": "<= 0.65"
+   },
+   {
+    "check": "mileage_coverage",
+    "passed": true,
+    "value": 0.999,
+    "required": ">= 0.8"
+   },
+   {
+    "check": "price_rises_with_year",
+    "passed": true,
+    "value": 0.595,
+    "required": ">= 0.4"
+   },
+   {
+    "check": "price_falls_with_mileage",
+    "passed": true,
+    "value": -0.601,
+    "required": "<= -0.1"
+   },
+   {
+    "check": "freshness_months",
+    "passed": true,
+    "value": 1,
+    "required": "< 36"
+   }
+  ]
+ },
+ "price_quantiles": {
+  "0.05": 29100.0,
+  "0.25": 41000.0,
+  "0.5": 56000.0,
+  "0.75": 83500.0,
+  "0.95": 180000.0
+ },
+ "missing_share": {
+  "trim": 1.0,
+  "mileage_km": 0.001,
+  "power_hp": 1.0,
+  "body_type": 1.0,
+  "region": 1.0
+ },
+ "top_brands": {
+  "toyota": 0.264,
+  "hyundai": 0.254,
+  "kia": 0.104,
+  "nissan": 0.079,
+  "mazda": 0.043,
+  "chevrolet": 0.036,
+  "geely": 0.033,
+  "mg": 0.027,
+  "ford": 0.025,
+  "suzuki": 0.024
+ }
+}

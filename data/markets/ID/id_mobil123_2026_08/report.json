@@ -1,0 +1,215 @@
+{
+ "steps": [
+  {
+   "step": "rows in the raw extract",
+   "rows": 9827
+  },
+  {
+   "step": "used cars, local currency",
+   "rows": 9827
+  },
+  {
+   "step": "has brand, model, year and price",
+   "rows": 9450
+  },
+  {
+   "step": "plausible year, price and mileage",
+   "rows": 8571
+  },
+  {
+   "step": "brand-new cars removed (under 100 km)",
+   "rows": 8571
+  },
+  {
+   "step": "identical ads removed",
+   "rows": 6667
+  },
+  {
+   "step": "car models with at least 10 ads",
+   "rows": 6292
+  }
+ ],
+ "rows_before_cap": 6667,
+ "unparsed_values": {
+  "fuel": {
+   "rows": 8,
+   "top_values": {
+    "Bahan Bakar": 2,
+    "2025-07-30 00:00:00": 2,
+    "2025-08-05 00:00:00": 2,
+    "2025-08-07 00:00:00": 1,
+    "2025-08-06 00:00:00": 1
+   }
+  },
+  "gearbox": {
+   "rows": 8,
+   "top_values": {
+    "Mobil Bekas": 6,
+    "Transmisi": 2
+   }
+  }
+ },
+ "labels": {
+  "model": {
+   "a200": "A200",
+   "accord": "Accord",
+   "agya": "Agya",
+   "alphard": "Alphard",
+   "apv": "APV",
+   "avanza": "Avanza",
+   "ayla": "Ayla",
+   "br-v": "BR-V",
+   "brio": "Brio",
+   "c200": "C200",
+   "c250": "C250",
+   "c300": "C300",
+   "calya": "Calya",
+   "camry": "Camry",
+   "carry": "Carry",
+   "city": "City",
+   "civic": "Civic",
+   "cla-class": "CLA-Class",
+   "cla200": "CLA200",
+   "cr-v": "CR-V",
+   "daihatsu": "Daihatsu",
+   "e200": "E200",
+   "e250": "E250",
+   "e300": "E300",
+   "ertiga": "Ertiga",
+   "fortuner": "Fortuner",
+   "freed": "Freed",
+   "g-class": "G-Class",
+   "gla200": "GLA200",
+   "glc200": "GLC200",
+   "glc250": "GLC250",
+   "glc300": "GLC300",
+   "gle400": "GLE400",
+   "gle450": "GLE450",
+   "gran max": "Gran Max",
+   "grand vitara": "Grand Vitara",
+   "harrier": "Harrier",
+   "honda": "Honda",
+   "hr-v": "HR-V",
+   "ignis": "Ignis",
+   "jazz": "Jazz",
+   "jimny": "Jimny",
+   "karimun wagon r": "Karimun Wagon R",
+   "kijang innova": "Kijang Innova",
+   "kijang innova zenix": "Kijang Innova Zenix",
+   "land cruiser": "Land Cruiser",
+   "luxio": "Luxio",
+   "ml-class": "ML-Class",
+   "mobilio": "Mobilio",
+   "odyssey": "Odyssey",
+   "raize": "Raize",
+   "rocky": "Rocky",
+   "rush": "Rush",
+   "s-class": "S-Class",
+   "s400l": "S400L",
+   "s450l": "S450L",
+   "sienta": "Sienta",
+   "sigra": "Sigra",
+   "sirion": "Sirion",
+   "suzuki": "Suzuki",
+   "terios": "Terios",
+   "toyota": "Toyota",
+   "vellfire": "Vellfire",
+   "veloz": "Veloz",
+   "voxy": "Voxy",
+   "wr-v": "WR-V",
+   "xenia": "Xenia",
+   "xl7": "XL7",
+   "yaris": "Yaris"
+  },
+  "region": {
+   "bekasi": "Bekasi",
+   "bogor": "Bogor",
+   "depok": "Depok",
+   "jakarta barat": "Jakarta Barat",
+   "jakarta pusat": "Jakarta Pusat",
+   "jakarta selatan": "Jakarta Selatan",
+   "jakarta timur": "Jakarta Timur",
+   "jakarta utara": "Jakarta Utara",
+   "tangerang": "Tangerang"
+  }
+ },
+ "quality": {
+  "passed": false,
+  "max_age_months": 36,
+  "checks": [
+   {
+    "check": "licence",
+    "passed": true,
+    "value": "CC-BY-4.0",
+    "required": "a reviewed licence that allows derivatives"
+   },
+   {
+    "check": "rows",
+    "passed": true,
+    "value": 6292,
+    "required": ">= 1000"
+   },
+   {
+    "check": "brands",
+    "passed": true,
+    "value": 14,
+    "required": ">= 10"
+   },
+   {
+    "check": "top3_brand_share",
+    "passed": false,
+    "value": 0.707,
+    "required": "<= 0.65"
+   },
+   {
+    "check": "mileage_coverage",
+    "passed": true,
+    "value": 1.0,
+    "required": ">= 0.8"
+   },
+   {
+    "check": "price_rises_with_year",
+    "passed": true,
+    "value": 0.862,
+    "required": ">= 0.4"
+   },
+   {
+    "check": "price_falls_with_mileage",
+    "passed": true,
+    "value": -0.648,
+    "required": "<= -0.1"
+   },
+   {
+    "check": "freshness_months",
+    "passed": true,
+    "value": 4,
+    "required": "< 36"
+   }
+  ]
+ },
+ "price_quantiles": {
+  "0.05": 101000000.0,
+  "0.25": 143000000.0,
+  "0.5": 196000000.0,
+  "0.75": 306250000.0,
+  "0.95": 669899999.9999996
+ },
+ "missing_share": {
+  "trim": 1.0,
+  "mileage_km": 0.0,
+  "power_hp": 1.0,
+  "body_type": 1.0
+ },
+ "top_brands": {
+  "honda": 0.377,
+  "toyota": 0.167,
+  "daihatsu": 0.162,
+  "suzuki": 0.113,
+  "mobil bekas": 0.052,
+  "c-class": 0.034,
+  "mercedes-benz": 0.029,
+  "e-class": 0.02,
+  "glc-class": 0.018,
+  "gle-class": 0.007
+ }
+}

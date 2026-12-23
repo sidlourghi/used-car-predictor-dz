@@ -114,6 +114,32 @@ an audit to remove any non-English interface text.
 
 ---
 
+## Week 1.7 — International markets (done 2026-12-23)
+
+Requested by the project owner: real data and an independent model per country. Details: `docs/international-market-architecture.md`.
+
+- [x] Research: 539 Kaggle results, Hugging Face, Zenodo, GitHub, 17 government portals (`docs/international-data-research.md`).
+- [x] 25 datasets downloaded, cleaned, checked and registered with source, licence and checksums.
+- [x] One model per country, split once, chosen by CV, range calibrated (conformal), measured on unseen ads. 20 countries open.
+      Tunisia and Azerbaijan failed validation; Indonesia, Pakistan and Bangladesh failed the data checks. They stay closed.
+- [x] API `/countries` and `/markets/...`; original endpoints unchanged.
+- [x] Frontend in six languages, checked in a real browser on desktop and phone size, including Arabic.
+- [x] Supabase migration written and tested on a local Postgres.
+
+**What is left, in order:**
+
+- [ ] **Owner, first:** read the terms of the marketplaces behind the datasets, or get advice, before any public deployment. They were not read
+      and may forbid reuse (`docs/international-data-research.md`, licences).
+- [ ] Owner: send the Ouedkniss request. With permission: `scripts/market.py ingest-algeria`, then `train DZ`.
+- [ ] Owner: run `supabase/migrations/20261223_international_markets.sql` on the Supabase project, fill `.env`, check that `logged` is true.
+- [ ] Owner: ask native speakers to read the translations, Arabic first.
+- [ ] Deployment: country models are git-ignored (licences), so the host needs its own copy. Set `API_URL`, `ALLOWED_ORIGINS`, `ADMIN_TOKEN`.
+- [ ] Refresh old data first: Australia, Morocco, India, Serbia. Then look for better data for Tunisia and Azerbaijan.
+- [ ] Repeat the portal searches that timed out (US, Italy, Australia, Brazil, Mexico, South Africa, New Zealand).
+- [ ] Time-based split: train on older ads, test on newer ones.
+
+---
+
 ## Week 2 — Cleaning, EDA, features (~12 h)
 
 1. **Cleaning (5 h)** — `src/clean.py`
@@ -149,7 +175,7 @@ an audit to remove any non-English interface text.
    - [ ] Raw quantile models often **under-cover** (on the synthetic data you'll see ~67%). If yours does,
          add *conformalized quantile regression*: hold out 20% of the training set, measure how far
          real prices fall outside the interval there, and widen the interval by that amount
-         (~20 lines of code; a great interview talking point). Ask Claude in "teach mode".
+         (~20 lines of code; a great interview talking point).
 4. **Error analysis (3 h)** — `notebooks/02_errors.ipynb`
    - [ ] Where is the model worst? (rare brands, very old cars, luxury cars, specific wilayas)
    - [ ] Fill `docs/MODEL_REPORT.md` with the table from `reports/` and these findings.
@@ -201,4 +227,4 @@ an audit to remove any non-English interface text.
 - [ ] SHAP or permutation importance chart in the README
 - [ ] Re-scrape monthly and plot how median prices change over time
 - [ ] Time-based split (train on older listings, test on newest) to measure drift
-- [ ] Arabic/French toggle in the frontend
+- [x] Arabic/French toggle in the frontend (six languages, Week 1.7)

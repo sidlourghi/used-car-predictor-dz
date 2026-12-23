@@ -1,0 +1,119 @@
+{
+ "checked_on": "2026-12-23",
+ "checks": [
+  {
+   "country": "US",
+   "check": "Check digit of the chassis number is right (9% if invented)",
+   "rows": 199690,
+   "result": 0.999
+  },
+  {
+   "country": "US",
+   "check": "Year coded in the chassis number is the year in the ad",
+   "rows": 199690,
+   "result": 0.999
+  },
+  {
+   "country": "GB",
+   "check": "Age code of the plate fits the registration year",
+   "rows": 460645,
+   "result": 0.994
+  },
+  {
+   "country": "AT",
+   "check": "Power written in the ad title is the power in the table (within 5 hp)",
+   "rows": 5238,
+   "result": 0.904
+  },
+  {
+   "country": "BE",
+   "check": "Power written in the ad title is the power in the table (within 5 hp)",
+   "rows": 8057,
+   "result": 0.923
+  },
+  {
+   "country": "DE",
+   "check": "Power written in the ad title is the power in the table (within 5 hp)",
+   "rows": 15478,
+   "result": 0.963
+  },
+  {
+   "country": "ES",
+   "check": "Power written in the ad title is the power in the table (within 5 hp)",
+   "rows": 14062,
+   "result": 0.98
+  },
+  {
+   "country": "FR",
+   "check": "Power written in the ad title is the power in the table (within 5 hp)",
+   "rows": 33259,
+   "result": 0.796
+  },
+  {
+   "country": "IT",
+   "check": "Power written in the ad title is the power in the table (within 5 hp)",
+   "rows": 88823,
+   "result": 0.92
+  },
+  {
+   "country": "NL",
+   "check": "Power written in the ad title is the power in the table (within 5 hp)",
+   "rows": 32593,
+   "result": 0.933
+  },
+  {
+   "country": "FR",
+   "check": "Correlation of median prices, same car and age, with AutoScout24, Nov 2025, zenodo.org/records/17643343",
+   "rows": 51,
+   "result": 0.989
+  },
+  {
+   "country": "ES",
+   "check": "Correlation of median prices, same car and age, with AutoScout24, Nov 2025, zenodo.org/records/17643343",
+   "rows": 32,
+   "result": 0.977
+  },
+  {
+   "country": "IT",
+   "check": "Correlation of median prices, same car and age, with AutoScout24, Nov 2025, zenodo.org/records/17643343",
+   "rows": 94,
+   "result": 0.992
+  },
+  {
+   "country": "DE",
+   "check": "Correlation of median prices, same car and age, with AutoScout24, Nov 2025, zenodo.org/records/17643343",
+   "rows": 116,
+   "result": 0.983
+  },
+  {
+   "country": "BE",
+   "check": "Correlation of median prices, same car and age, with AutoScout24, Nov 2025, zenodo.org/records/17643343",
+   "rows": 56,
+   "result": 0.993
+  },
+  {
+   "country": "NL",
+   "check": "Correlation of median prices, same car and age, with AutoScout24, Nov 2025, zenodo.org/records/17643343",
+   "rows": 55,
+   "result": 0.972
+  },
+  {
+   "country": "AT",
+   "check": "Correlation of median prices, same car and age, with AutoScout24, Nov 2025, zenodo.org/records/17643343",
+   "rows": 31,
+   "result": 0.977
+  },
+  {
+   "country": "PL",
+   "check": "Correlation of median prices, same car and age, with Kaggle aleksandrglotov/car-prices-poland, Jan 2022",
+   "rows": 957,
+   "result": 0.982
+  },
+  {
+   "country": "US",
+   "check": "Correlation of median prices, same car and age, with Kaggle andreinovikov/used-cars-dataset, Apr 2023",
+   "rows": 1282,
+   "result": 0.969
+  }
+ ]
+}

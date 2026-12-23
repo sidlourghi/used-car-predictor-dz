@@ -1,0 +1,444 @@
+{
+ "model_id": "us_carscom_2026_10-m1",
+ "country": "US",
+ "currency": "USD",
+ "dataset_id": "us_carscom_2026_10",
+ "dataset_version": "2026-10",
+ "trained_at": "2026-12-23T21:23:30+00:00",
+ "algorithm": "hist_gb_large",
+ "fields": [
+  "fuel",
+  "body_type",
+  "trim",
+  "region"
+ ],
+ "features": [
+  "brand",
+  "brand_model",
+  "age",
+  "log_km",
+  "km_per_year",
+  "km_missing",
+  "fuel",
+  "body_type",
+  "brand_model_trim",
+  "region"
+ ],
+ "rows": {
+  "total": 98299,
+  "train": 78639,
+  "used_for_fitting": 76804,
+  "calibration": 15728,
+  "test": 19660
+ },
+ "comparison": [
+  {
+   "model": "baseline_median",
+   "cv_mae_log": null,
+   "mae": 9842.86,
+   "rmse": 17488.87,
+   "mape_pct": 45.6,
+   "median_ape_pct": 18.81,
+   "r2": 0.6635,
+   "r2_log": 0.4959
+  },
+  {
+   "model": "ridge",
+   "cv_mae_log": 0.1689,
+   "mae": 5910.03,
+   "rmse": 12434.75,
+   "mape_pct": 19.1,
+   "median_ape_pct": 12.82,
+   "r2": 0.8299,
+   "r2_log": 0.8521
+  },
+  {
+   "model": "random_forest",
+   "cv_mae_log": 0.1137,
+   "mae": 3926.95,
+   "rmse": 9488.01,
+   "mape_pct": 12.55,
+   "median_ape_pct": 8.02,
+   "r2": 0.901,
+   "r2_log": 0.9262
+  },
+  {
+   "model": "hist_gb",
+   "cv_mae_log": 0.1113,
+   "mae": 3915.71,
+   "rmse": 9521.75,
+   "mape_pct": 12.03,
+   "median_ape_pct": 8.0,
+   "r2": 0.9003,
+   "r2_log": 0.9341
+  },
+  {
+   "model": "hist_gb_large",
+   "cv_mae_log": 0.1042,
+   "mae": 3606.97,
+   "rmse": 9317.28,
+   "mape_pct": 11.21,
+   "median_ape_pct": 7.22,
+   "r2": 0.9045,
+   "r2_log": 0.9397
+  }
+ ],
+ "metrics": {
+  "mae": 3606.97,
+  "rmse": 9317.28,
+  "mape_pct": 11.21,
+  "median_ape_pct": 7.22,
+  "r2": 0.9045,
+  "r2_log": 0.9397
+ },
+ "interval": {
+  "target": 0.8,
+  "coverage_test": 0.8081,
+  "conformal_offset_log": 0.0148,
+  "median_width_pct": 34.3
+ },
+ "essentials": {
+  "mae": 5035.38,
+  "median_ape_pct": 9.71,
+  "coverage_test": 0.8017,
+  "median_width_pct": 43.5
+ },
+ "error_distribution_pct": {
+  "p5": -19.4,
+  "p25": -6.7,
+  "p50": 0.3,
+  "p75": 7.8,
+  "p95": 27.6
+ },
+ "segments": {
+  "price": [
+   {
+    "group": "cheapest quarter",
+    "rows": 4915,
+    "median_ape_pct": 11.6,
+    "mae": 1913.64,
+    "coverage": 0.757
+   },
+   {
+    "group": "2nd quarter",
+    "rows": 4927,
+    "median_ape_pct": 6.0,
+    "mae": 1950.28,
+    "coverage": 0.843
+   },
+   {
+    "group": "3rd quarter",
+    "rows": 4904,
+    "median_ape_pct": 6.0,
+    "mae": 2738.14,
+    "coverage": 0.844
+   },
+   {
+    "group": "dearest quarter",
+    "rows": 4914,
+    "median_ape_pct": 6.9,
+    "mae": 7828.75,
+    "coverage": 0.788
+   }
+  ],
+  "age": [
+   {
+    "group": "0-2 years",
+    "rows": 9249,
+    "median_ape_pct": 5.9,
+    "mae": 3946.76,
+    "coverage": 0.825
+   },
+   {
+    "group": "3-5",
+    "rows": 4581,
+    "median_ape_pct": 6.8,
+    "mae": 3660.58,
+    "coverage": 0.819
+   },
+   {
+    "group": "6-10",
+    "rows": 3730,
+    "median_ape_pct": 9.6,
+    "mae": 2901.48,
+    "coverage": 0.789
+   },
+   {
+    "group": "11-15",
+    "rows": 1533,
+    "median_ape_pct": 13.5,
+    "mae": 2364.51,
+    "coverage": 0.759
+   },
+   {
+    "group": "16+",
+    "rows": 567,
+    "median_ape_pct": 21.5,
+    "mae": 5631.38,
+    "coverage": 0.697
+   }
+  ],
+  "brand": [
+   {
+    "group": "ford",
+    "rows": 1428,
+    "median_ape_pct": 7.3,
+    "mae": 4058.59,
+    "coverage": 0.805
+   },
+   {
+    "group": "chevrolet",
+    "rows": 1322,
+    "median_ape_pct": 7.7,
+    "mae": 3348.14,
+    "coverage": 0.8
+   },
+   {
+    "group": "toyota",
+    "rows": 1099,
+    "median_ape_pct": 6.5,
+    "mae": 2698.45,
+    "coverage": 0.837
+   },
+   {
+    "group": "honda",
+    "rows": 1033,
+    "median_ape_pct": 5.7,
+    "mae": 1841.1,
+    "coverage": 0.829
+   },
+   {
+    "group": "nissan",
+    "rows": 1010,
+    "median_ape_pct": 7.0,
+    "mae": 2030.28,
+    "coverage": 0.803
+   },
+   {
+    "group": "bmw",
+    "rows": 904,
+    "median_ape_pct": 9.0,
+    "mae": 4889.91,
+    "coverage": 0.794
+   },
+   {
+    "group": "gmc",
+    "rows": 898,
+    "median_ape_pct": 7.7,
+    "mae": 3647.88,
+    "coverage": 0.771
+   },
+   {
+    "group": "jeep",
+    "rows": 891,
+    "median_ape_pct": 7.7,
+    "mae": 2684.28,
+    "coverage": 0.809
+   },
+   {
+    "group": "hyundai",
+    "rows": 881,
+    "median_ape_pct": 6.4,
+    "mae": 1790.59,
+    "coverage": 0.822
+   },
+   {
+    "group": "mercedes-benz",
+    "rows": 870,
+    "median_ape_pct": 8.1,
+    "mae": 6294.2,
+    "coverage": 0.768
+   },
+   {
+    "group": "kia",
+    "rows": 823,
+    "median_ape_pct": 6.4,
+    "mae": 1838.84,
+    "coverage": 0.817
+   },
+   {
+    "group": "subaru",
+    "rows": 779,
+    "median_ape_pct": 5.3,
+    "mae": 1749.01,
+    "coverage": 0.837
+   }
+  ],
+  "fuel": [
+   {
+    "group": "diesel",
+    "rows": 562,
+    "median_ape_pct": 5.5,
+    "mae": 5428.52,
+    "coverage": 0.781
+   },
+   {
+    "group": "electric",
+    "rows": 738,
+    "median_ape_pct": 7.1,
+    "mae": 3819.87,
+    "coverage": 0.829
+   },
+   {
+    "group": "ethanol",
+    "rows": 152,
+    "median_ape_pct": 11.6,
+    "mae": 2621.2,
+    "coverage": 0.704
+   },
+   {
+    "group": "hybrid",
+    "rows": 747,
+    "median_ape_pct": 6.0,
+    "mae": 3877.65,
+    "coverage": 0.818
+   },
+   {
+    "group": "petrol",
+    "rows": 16125,
+    "median_ape_pct": 7.5,
+    "mae": 3575.08,
+    "coverage": 0.806
+   }
+  ],
+  "region": [
+   {
+    "group": "Texas",
+    "rows": 1788,
+    "median_ape_pct": 8.0,
+    "mae": 4225.1,
+    "coverage": 0.777
+   },
+   {
+    "group": "Florida",
+    "rows": 1745,
+    "median_ape_pct": 7.8,
+    "mae": 4500.07,
+    "coverage": 0.817
+   },
+   {
+    "group": "California",
+    "rows": 1587,
+    "median_ape_pct": 7.3,
+    "mae": 4116.9,
+    "coverage": 0.82
+   },
+   {
+    "group": "Illinois",
+    "rows": 1112,
+    "median_ape_pct": 6.9,
+    "mae": 3527.69,
+    "coverage": 0.804
+   },
+   {
+    "group": "Ohio",
+    "rows": 928,
+    "median_ape_pct": 7.0,
+    "mae": 2934.44,
+    "coverage": 0.79
+   },
+   {
+    "group": "New Jersey",
+    "rows": 772,
+    "median_ape_pct": 8.0,
+    "mae": 3454.57,
+    "coverage": 0.773
+   },
+   {
+    "group": "Pennsylvania",
+    "rows": 751,
+    "median_ape_pct": 6.4,
+    "mae": 3100.73,
+    "coverage": 0.827
+   },
+   {
+    "group": "New York",
+    "rows": 724,
+    "median_ape_pct": 6.5,
+    "mae": 3450.09,
+    "coverage": 0.845
+   },
+   {
+    "group": "Virginia",
+    "rows": 713,
+    "median_ape_pct": 8.9,
+    "mae": 3349.12,
+    "coverage": 0.764
+   },
+   {
+    "group": "Georgia",
+    "rows": 677,
+    "median_ape_pct": 7.1,
+    "mae": 3989.12,
+    "coverage": 0.827
+   },
+   {
+    "group": "North Carolina",
+    "rows": 578,
+    "median_ape_pct": 6.2,
+    "mae": 3203.99,
+    "coverage": 0.843
+   },
+   {
+    "group": "Michigan",
+    "rows": 565,
+    "median_ape_pct": 6.7,
+    "mae": 3415.87,
+    "coverage": 0.777
+   }
+  ]
+ },
+ "validation": {
+  "passed": true,
+  "checks": [
+   {
+    "check": "test_rows",
+    "passed": true,
+    "value": 19660,
+    "required": ">= 200"
+   },
+   {
+    "check": "mae_gain_vs_baseline",
+    "passed": true,
+    "value": 0.634,
+    "required": ">= 0.15"
+   },
+   {
+    "check": "r2_log",
+    "passed": true,
+    "value": 0.9397,
+    "required": ">= 0.75"
+   },
+   {
+    "check": "median_ape",
+    "passed": true,
+    "value": 0.0722,
+    "required": "<= 0.2"
+   },
+   {
+    "check": "interval_coverage",
+    "passed": true,
+    "value": 0.8081,
+    "required": "0.75 to 0.85"
+   },
+   {
+    "check": "artifact_mb",
+    "passed": true,
+    "value": 3.2,
+    "required": "<= 40"
+   },
+   {
+    "check": "essentials_median_ape",
+    "passed": true,
+    "value": 0.0971,
+    "required": "<= 0.2"
+   },
+   {
+    "check": "essentials_coverage",
+    "passed": true,
+    "value": 0.8017,
+    "required": "0.75 to 0.85"
+   }
+  ]
+ }
+}

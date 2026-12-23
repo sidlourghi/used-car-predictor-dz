@@ -1,0 +1,397 @@
+{
+ "model_id": "au_used_2025_03-m1",
+ "country": "AU",
+ "currency": "AUD",
+ "dataset_id": "au_used_2025_03",
+ "dataset_version": "2025-03",
+ "trained_at": "2026-12-23T21:23:21+00:00",
+ "algorithm": "hist_gb",
+ "fields": [
+  "fuel",
+  "gearbox",
+  "engine_cc",
+  "body_type",
+  "region"
+ ],
+ "features": [
+  "brand",
+  "brand_model",
+  "age",
+  "log_km",
+  "km_per_year",
+  "km_missing",
+  "fuel",
+  "gearbox",
+  "engine_cc",
+  "body_type",
+  "region"
+ ],
+ "rows": {
+  "total": 13135,
+  "train": 10508,
+  "used_for_fitting": 10371,
+  "calibration": 2102,
+  "test": 2627
+ },
+ "comparison": [
+  {
+   "model": "baseline_median",
+   "cv_mae_log": null,
+   "mae": 10331.07,
+   "rmse": 15134.98,
+   "mape_pct": 28.18,
+   "median_ape_pct": 18.46,
+   "r2": 0.5524,
+   "r2_log": 0.5246
+  },
+  {
+   "model": "ridge",
+   "cv_mae_log": 0.1501,
+   "mae": 6259.0,
+   "rmse": 9869.88,
+   "mape_pct": 14.81,
+   "median_ape_pct": 12.28,
+   "r2": 0.8096,
+   "r2_log": 0.8509
+  },
+  {
+   "model": "random_forest",
+   "cv_mae_log": 0.1085,
+   "mae": 4477.14,
+   "rmse": 7107.54,
+   "mape_pct": 10.97,
+   "median_ape_pct": 8.19,
+   "r2": 0.9013,
+   "r2_log": 0.9074
+  },
+  {
+   "model": "hist_gb",
+   "cv_mae_log": 0.1017,
+   "mae": 4343.1,
+   "rmse": 6694.44,
+   "mape_pct": 10.57,
+   "median_ape_pct": 8.12,
+   "r2": 0.9124,
+   "r2_log": 0.9171
+  },
+  {
+   "model": "hist_gb_large",
+   "cv_mae_log": 0.101,
+   "mae": 4239.26,
+   "rmse": 6594.6,
+   "mape_pct": 10.28,
+   "median_ape_pct": 7.87,
+   "r2": 0.915,
+   "r2_log": 0.92
+  }
+ ],
+ "metrics": {
+  "mae": 4343.1,
+  "rmse": 6694.44,
+  "mape_pct": 10.57,
+  "median_ape_pct": 8.12,
+  "r2": 0.9124,
+  "r2_log": 0.9171
+ },
+ "interval": {
+  "target": 0.8,
+  "coverage_test": 0.8043,
+  "conformal_offset_log": 0.0312,
+  "median_width_pct": 35.1
+ },
+ "essentials": {
+  "mae": 5311.21,
+  "median_ape_pct": 9.26,
+  "coverage_test": 0.7948,
+  "median_width_pct": 39.9
+ },
+ "error_distribution_pct": {
+  "p5": -20.5,
+  "p25": -8.0,
+  "p50": -0.1,
+  "p75": 8.3,
+  "p95": 23.8
+ },
+ "segments": {
+  "price": [
+   {
+    "group": "cheapest quarter",
+    "rows": 657,
+    "median_ape_pct": 8.1,
+    "mae": 2303.73,
+    "coverage": 0.781
+   },
+   {
+    "group": "2nd quarter",
+    "rows": 672,
+    "median_ape_pct": 7.7,
+    "mae": 2911.13,
+    "coverage": 0.85
+   },
+   {
+    "group": "3rd quarter",
+    "rows": 641,
+    "median_ape_pct": 8.4,
+    "mae": 4243.98,
+    "coverage": 0.839
+   },
+   {
+    "group": "dearest quarter",
+    "rows": 657,
+    "median_ape_pct": 8.3,
+    "mae": 7943.85,
+    "coverage": 0.747
+   }
+  ],
+  "age": [
+   {
+    "group": "0-2 years",
+    "rows": 707,
+    "median_ape_pct": 7.5,
+    "mae": 5005.33,
+    "coverage": 0.826
+   },
+   {
+    "group": "3-5",
+    "rows": 961,
+    "median_ape_pct": 8.2,
+    "mae": 4648.76,
+    "coverage": 0.809
+   },
+   {
+    "group": "6-10",
+    "rows": 798,
+    "median_ape_pct": 7.8,
+    "mae": 3468.88,
+    "coverage": 0.796
+   },
+   {
+    "group": "11-15",
+    "rows": 138,
+    "median_ape_pct": 13.1,
+    "mae": 3024.86,
+    "coverage": 0.775
+   }
+  ],
+  "brand": [
+   {
+    "group": "toyota",
+    "rows": 488,
+    "median_ape_pct": 7.4,
+    "mae": 5029.49,
+    "coverage": 0.816
+   },
+   {
+    "group": "ford",
+    "rows": 240,
+    "median_ape_pct": 7.2,
+    "mae": 4915.58,
+    "coverage": 0.825
+   },
+   {
+    "group": "hyundai",
+    "rows": 209,
+    "median_ape_pct": 10.2,
+    "mae": 3757.41,
+    "coverage": 0.761
+   },
+   {
+    "group": "mazda",
+    "rows": 188,
+    "median_ape_pct": 6.6,
+    "mae": 2844.22,
+    "coverage": 0.851
+   },
+   {
+    "group": "kia",
+    "rows": 176,
+    "median_ape_pct": 7.4,
+    "mae": 3214.04,
+    "coverage": 0.795
+   },
+   {
+    "group": "mitsubishi",
+    "rows": 166,
+    "median_ape_pct": 8.2,
+    "mae": 3227.41,
+    "coverage": 0.825
+   },
+   {
+    "group": "nissan",
+    "rows": 126,
+    "median_ape_pct": 8.9,
+    "mae": 3844.56,
+    "coverage": 0.722
+   },
+   {
+    "group": "mercedes-benz",
+    "rows": 122,
+    "median_ape_pct": 8.8,
+    "mae": 6973.28,
+    "coverage": 0.787
+   },
+   {
+    "group": "volkswagen",
+    "rows": 115,
+    "median_ape_pct": 10.2,
+    "mae": 4543.91,
+    "coverage": 0.774
+   },
+   {
+    "group": "bmw",
+    "rows": 106,
+    "median_ape_pct": 8.9,
+    "mae": 6596.87,
+    "coverage": 0.821
+   },
+   {
+    "group": "subaru",
+    "rows": 86,
+    "median_ape_pct": 7.8,
+    "mae": 2824.44,
+    "coverage": 0.872
+   },
+   {
+    "group": "holden",
+    "rows": 72,
+    "median_ape_pct": 11.8,
+    "mae": 3705.61,
+    "coverage": 0.792
+   }
+  ],
+  "fuel": [
+   {
+    "group": "diesel",
+    "rows": 925,
+    "median_ape_pct": 8.0,
+    "mae": 4990.35,
+    "coverage": 0.791
+   },
+   {
+    "group": "electric",
+    "rows": 36,
+    "median_ape_pct": 9.4,
+    "mae": 6273.19,
+    "coverage": 0.75
+   },
+   {
+    "group": "hybrid",
+    "rows": 152,
+    "median_ape_pct": 8.2,
+    "mae": 4482.13,
+    "coverage": 0.836
+   },
+   {
+    "group": "petrol",
+    "rows": 1514,
+    "median_ape_pct": 8.1,
+    "mae": 3887.8,
+    "coverage": 0.81
+   }
+  ],
+  "region": [
+   {
+    "group": "queensland",
+    "rows": 739,
+    "median_ape_pct": 8.5,
+    "mae": 3999.41,
+    "coverage": 0.785
+   },
+   {
+    "group": "western australia",
+    "rows": 650,
+    "median_ape_pct": 7.7,
+    "mae": 4574.96,
+    "coverage": 0.822
+   },
+   {
+    "group": "victoria",
+    "rows": 482,
+    "median_ape_pct": 8.3,
+    "mae": 4674.38,
+    "coverage": 0.809
+   },
+   {
+    "group": "new south wales",
+    "rows": 418,
+    "median_ape_pct": 9.3,
+    "mae": 4941.87,
+    "coverage": 0.785
+   },
+   {
+    "group": "tasmania",
+    "rows": 117,
+    "median_ape_pct": 6.4,
+    "mae": 3156.86,
+    "coverage": 0.863
+   },
+   {
+    "group": "australian capital territory",
+    "rows": 81,
+    "median_ape_pct": 8.6,
+    "mae": 4094.33,
+    "coverage": 0.765
+   },
+   {
+    "group": "south australia",
+    "rows": 81,
+    "median_ape_pct": 6.7,
+    "mae": 3006.93,
+    "coverage": 0.827
+   }
+  ]
+ },
+ "validation": {
+  "passed": true,
+  "checks": [
+   {
+    "check": "test_rows",
+    "passed": true,
+    "value": 2627,
+    "required": ">= 200"
+   },
+   {
+    "check": "mae_gain_vs_baseline",
+    "passed": true,
+    "value": 0.58,
+    "required": ">= 0.15"
+   },
+   {
+    "check": "r2_log",
+    "passed": true,
+    "value": 0.9171,
+    "required": ">= 0.75"
+   },
+   {
+    "check": "median_ape",
+    "passed": true,
+    "value": 0.0812,
+    "required": "<= 0.2"
+   },
+   {
+    "check": "interval_coverage",
+    "passed": true,
+    "value": 0.8043,
+    "required": "0.75 to 0.85"
+   },
+   {
+    "check": "artifact_mb",
+    "passed": true,
+    "value": 1.2,
+    "required": "<= 40"
+   },
+   {
+    "check": "essentials_median_ape",
+    "passed": true,
+    "value": 0.0926,
+    "required": "<= 0.2"
+   },
+   {
+    "check": "essentials_coverage",
+    "passed": true,
+    "value": 0.7948,
+    "required": "0.75 to 0.85"
+   }
+  ]
+ }
+}

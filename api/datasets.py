@@ -60,6 +60,14 @@ def _json_safe_preview(df: pd.DataFrame, n: int = 5) -> list[dict]:
     return df.head(n).where(pd.notna(df.head(n)), None).to_dict(orient="records")
 
 
+def _load_upload(upload_id: str) -> dict:
+    """An upload in progress, or a 404 when the id is unknown or expired."""
+    try:
+        return staging.load_meta(upload_id)
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+
+
 @router.post("/datasets/upload")
 async def upload_dataset(
     file: UploadFile = File(...),
@@ -131,7 +139,7 @@ class MapRequest(BaseModel):
 def map_columns(upload_id: str, body: MapRequest) -> dict:
     """Step 2: resolve ambiguous/unmapped columns. Never guesses — only
     applies mappings the caller explicitly confirms."""
-    meta = staging.load_meta(upload_id)
+    meta = _load_upload(upload_id)
     mapping = dict(meta["mapping"])
     mapping.update(body.mapping_overrides)
     if body.combined_name_column:
@@ -153,7 +161,7 @@ def validate_dataset(upload_id: str) -> dict:
     """Step 3: apply the confirmed mapping + unit conversion, run the same
     generic validation every dataset goes through, and return the report for
     review. Nothing is registered yet."""
-    meta = staging.load_meta(upload_id)
+    meta = _load_upload(upload_id)
     targets = {v for v in meta["mapping"].values() if v != COMBINED_NAME_TARGET}
     if any(v == COMBINED_NAME_TARGET for v in meta["mapping"].values()):
         targets |= {"brand", "model"}
@@ -176,7 +184,7 @@ def register_dataset(upload_id: str) -> dict:
     """Step 4: write the dataset permanently and register it as a candidate
     (status "candidate" — never auto-activated). Reuses the exact same
     finalize_dataset() that scripts/add_dataset.py uses."""
-    meta = staging.load_meta(upload_id)
+    meta = _load_upload(upload_id)
     if meta.get("status") != "validated" or meta.get("report", {}).get("errors"):
         raise HTTPException(status_code=400, detail="Run /validate first and resolve any errors before registering.")
 

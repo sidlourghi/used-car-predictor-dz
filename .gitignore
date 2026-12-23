@@ -57,3 +57,8 @@ Thumbs.db
 # Editors
 .vscode/
 .idea/
+
+# Country markets: tables rebuilt with scripts/market.py ingest (licences differ, see docs/)
+data/markets/*/*/raw.parquet
+data/markets/*/*/clean.parquet
+models/markets/

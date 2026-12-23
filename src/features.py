@@ -35,3 +35,27 @@ def build_features(df: pd.DataFrame, reference_year: int | None = None) -> pd.Da
         out[col] = df.get(col, pd.Series(np.nan, index=df.index)).fillna("unknown").astype(str)
     out["brand_model"] = out["brand"] + " " + df["model"].fillna("unknown").astype(str)
     return out[FEATURES]
+
+
+# --- Country markets (src/markets) ------------------------------------------------------------
+# Every market has different columns, so its feature list is built from the fields its data has.
+MARKET_BASE = ["brand", "brand_model", "age", "log_km", "km_per_year", "km_missing"]
+MARKET_OPTIONAL = {"fuel": "fuel", "gearbox": "gearbox", "body_type": "body_type", "region": "region",
+                   "engine_cc": "engine_cc", "power_hp": "power_hp", "trim": "brand_model_trim"}
+
+
+def market_feature_names(fields: list[str]) -> list[str]:
+    return MARKET_BASE + [MARKET_OPTIONAL[f] for f in fields]
+
+
+def build_market_features(df: pd.DataFrame, fields: list[str], reference_year: int) -> pd.DataFrame:
+    """build_features() plus the optional columns of one market (`fields`)."""
+    out = build_features(df, reference_year)
+    for col in ("body_type", "region"):
+        if col in fields:
+            out[col] = df[col].fillna("unknown").astype(str)
+    if "power_hp" in fields:
+        out["power_hp"] = pd.to_numeric(df["power_hp"], errors="coerce")
+    if "trim" in fields:
+        out["brand_model_trim"] = out["brand_model"] + " " + df["trim"].fillna("unknown").astype(str)
+    return out[market_feature_names(fields)]

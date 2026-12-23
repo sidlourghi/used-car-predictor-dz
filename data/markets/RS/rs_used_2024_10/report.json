@@ -1,0 +1,122 @@
+{
+ "steps": [
+  {
+   "step": "rows in the raw extract",
+   "rows": 8413
+  },
+  {
+   "step": "used cars, local currency",
+   "rows": 8413
+  },
+  {
+   "step": "has brand, model, year and price",
+   "rows": 8413
+  },
+  {
+   "step": "plausible year, price and mileage",
+   "rows": 8020
+  },
+  {
+   "step": "brand-new cars removed (under 100 km)",
+   "rows": 8009
+  },
+  {
+   "step": "identical ads removed",
+   "rows": 7977
+  },
+  {
+   "step": "same car at another price removed",
+   "rows": 7975
+  },
+  {
+   "step": "car models with at least 10 ads",
+   "rows": 6478
+  }
+ ],
+ "rows_before_cap": 7975,
+ "unparsed_values": {},
+ "labels": {},
+ "quality": {
+  "passed": true,
+  "max_age_months": 36,
+  "checks": [
+   {
+    "check": "licence",
+    "passed": true,
+    "value": "MIT",
+    "required": "a reviewed licence that allows derivatives"
+   },
+   {
+    "check": "rows",
+    "passed": true,
+    "value": 6478,
+    "required": ">= 1000"
+   },
+   {
+    "check": "brands",
+    "passed": true,
+    "value": 31,
+    "required": ">= 10"
+   },
+   {
+    "check": "top3_brand_share",
+    "passed": true,
+    "value": 0.37,
+    "required": "<= 0.65"
+   },
+   {
+    "check": "mileage_coverage",
+    "passed": true,
+    "value": 0.992,
+    "required": ">= 0.8"
+   },
+   {
+    "check": "price_rises_with_year",
+    "passed": true,
+    "value": 0.795,
+    "required": ">= 0.4"
+   },
+   {
+    "check": "price_falls_with_mileage",
+    "passed": true,
+    "value": -0.299,
+    "required": "<= -0.1"
+   },
+   {
+    "check": "freshness_months",
+    "passed": true,
+    "value": 26,
+    "required": "< 36"
+   }
+  ]
+ },
+ "price_quantiles": {
+  "0.05": 650.0,
+  "0.25": 1799.25,
+  "0.5": 3350.0,
+  "0.75": 5796.75,
+  "0.95": 12990.0
+ },
+ "missing_share": {
+  "trim": 1.0,
+  "mileage_km": 0.008,
+  "fuel": 0.0,
+  "gearbox": 0.0,
+  "engine_cc": 0.006,
+  "power_hp": 0.002,
+  "body_type": 0.0,
+  "region": 1.0
+ },
+ "top_brands": {
+  "volkswagen": 0.164,
+  "opel": 0.115,
+  "audi": 0.091,
+  "renault": 0.087,
+  "fiat": 0.08,
+  "peugeot": 0.075,
+  "bmw": 0.068,
+  "citroen": 0.056,
+  "ford": 0.056,
+  "mercedes-benz": 0.04
+ }
+}

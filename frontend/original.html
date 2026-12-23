@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Original predictor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>Original predictor</h1>
+      <p class="sub">Uses the one model that is active in the original dataset registry.</p>
+      <nav class="tabs"><a href="index.html">All countries</a><a href="original.html" class="active">Estimate</a><a href="datasets.html">Dataset &amp; Model</a><a href="add-dataset.html">Add Dataset</a></nav>
+    </header>
+
+    <p id="dataset-banner" class="banner" hidden></p>
+
+    <form id="car-form">
+      <label>Brand
+        <select id="brand" required><option value="">Loading…</option></select>
+      </label>
+      <label>Model
+        <select id="model" required disabled><option value="">Choose a brand first</option></select>
+      </label>
+      <div class="row">
+        <label>Year <input id="year" type="number" required /></label>
+        <label>Mileage (km) <input id="mileage_km" type="number" min="0" step="1000" placeholder="120000" /></label>
+      </div>
+      <div class="row">
+        <label>Fuel <select id="fuel"><option value="">—</option></select></label>
+        <label>Gearbox <select id="gearbox"><option value="">—</option></select></label>
+      </div>
+      <div class="row">
+        <label id="wilaya-row" hidden>Wilaya (province) <select id="wilaya"><option value="">—</option></select></label>
+        <label>Engine (cc) <input id="engine_cc" type="number" min="600" max="7000" step="100" placeholder="1500" /></label>
+      </div>
+      <button type="submit" id="submit">Estimate price</button>
+    </form>
+
+    <section id="result" hidden>
+      <p class="label">Estimated price <span id="result-country"></span></p>
+      <p class="price" id="price"></p>
+      <p class="range" id="range"></p>
+      <p class="range" id="millions"></p>
+      <p class="note">The range aims to hold 80% of advertised prices; the Dataset &amp; Model page shows
+        how often it really did in testing. This is an estimate, not a valuation. Model version <span id="version"></span>.</p>
+    </section>
+    <p id="error" class="error" hidden></p>
+
+    <footer>Built with scikit-learn, FastAPI and vanilla JS · <a href="https://github.com/YOUR_USERNAME/used-car-predictor-dz">Source</a></footer>
+  </main>
+  <script src="original.js"></script>
+</body>
+</html>

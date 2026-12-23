@@ -1,0 +1,240 @@
+{
+ "steps": [
+  {
+   "step": "rows in the raw extract",
+   "rows": 5395
+  },
+  {
+   "step": "used cars, local currency",
+   "rows": 4070
+  },
+  {
+   "step": "has brand, model, year and price",
+   "rows": 4048
+  },
+  {
+   "step": "plausible year, price and mileage",
+   "rows": 3908
+  },
+  {
+   "step": "brand-new cars removed (under 100 km)",
+   "rows": 3907
+  },
+  {
+   "step": "identical ads removed",
+   "rows": 3664
+  },
+  {
+   "step": "same car at another price removed",
+   "rows": 3662
+  },
+  {
+   "step": "car models with at least 10 ads",
+   "rows": 2830
+  }
+ ],
+ "rows_before_cap": 3662,
+ "unparsed_values": {
+  "body_type": {
+   "rows": 792,
+   "top_values": {
+    "Autres": 792
+   }
+  }
+ },
+ "labels": {
+  "model": {
+   "a3": "A3",
+   "a4": "A4",
+   "a5": "A5",
+   "actyon": "Actyon",
+   "astra": "Astra",
+   "autres": "Autres",
+   "aveo": "Aveo",
+   "aygo": "Aygo",
+   "berlingo": "Berlingo",
+   "bt-50": "BT-50",
+   "c-elysee": "C-Elysée",
+   "c3": "C3",
+   "c4": "C4",
+   "c4 cactus": "C4 Cactus",
+   "c5": "C5",
+   "caddy": "Caddy",
+   "capture": "Capture",
+   "cayenne": "Cayenne",
+   "celerio": "Celerio",
+   "classe a": "Classe A",
+   "classe c": "Classe C",
+   "classe c coupe": "Classe C Coupe",
+   "classe cla": "Classe CLA",
+   "classe e": "Classe E",
+   "clio": "Clio",
+   "corsa": "Corsa",
+   "cruze": "Cruze",
+   "d-max": "D-MAX",
+   "doblo": "Doblo",
+   "dokker": "Dokker",
+   "ducato": "Ducato",
+   "ecosport": "ECOSPORT",
+   "expert": "Expert",
+   "fiesta": "Fiesta",
+   "fiorino": "Fiorino",
+   "focus": "Focus",
+   "focus c-max": "Focus C-MAX",
+   "gk-gl": "GK-GL",
+   "golf": "Golf",
+   "golf 6": "Golf 6",
+   "golf 7": "Golf 7",
+   "golf 8": "Golf 8",
+   "grand i10": "Grand i10",
+   "grande punto": "Grande Punto",
+   "h6": "H6",
+   "hi ace": "Hi Ace",
+   "hilux": "Hilux",
+   "hover": "Hover",
+   "i 10": "I 10",
+   "i 20": "I 20",
+   "ibiza": "Ibiza",
+   "jetta": "Jetta",
+   "juke": "Juke",
+   "jumpy": "Jumpy",
+   "kadjar": "Kadjar",
+   "kangoo": "Kangoo",
+   "l200": "L200",
+   "leon": "Leon",
+   "logan": "Logan",
+   "megane": "Megane",
+   "megane estate": "Megane Estate",
+   "nemo": "Nemo",
+   "octavia": "Octavia",
+   "one": "One",
+   "palio": "Palio",
+   "panda": "Panda",
+   "partner": "Partner",
+   "passat": "Passat",
+   "passat cc": "Passat CC",
+   "picanto": "Picanto",
+   "polo": "Polo",
+   "punto": "Punto",
+   "q3": "Q3",
+   "qashqai": "Qashqai",
+   "qq": "QQ",
+   "range rover evoque": "Range Rover Evoque",
+   "range rover sport": "Range Rover Sport",
+   "rav 4": "RAV 4",
+   "rio": "Rio",
+   "sandero": "Sandero",
+   "saxo": "Saxo",
+   "serie 1": "Serie 1",
+   "serie 3": "Serie 3",
+   "serie 3 gt": "Serie 3 GT",
+   "serie 4": "Serie 4",
+   "serie 5": "Serie 5",
+   "spark": "Spark",
+   "sportage": "Sportage",
+   "swift": "Swift",
+   "symbol": "Symbol",
+   "tiggo": "Tiggo",
+   "tiguan": "Tiguan",
+   "transporter": "Transporter",
+   "tucson": "Tucson",
+   "x1": "X1",
+   "yaris": "Yaris",
+   "zs": "ZS"
+  },
+  "region": {
+   "ariana": "Ariana",
+   "ben arous": "Ben Arous",
+   "bizerte": "Bizerte",
+   "kairouan": "Kairouan",
+   "la manouba": "La Manouba",
+   "medenine": "Médenine",
+   "monastir": "Monastir",
+   "nabeul": "Nabeul",
+   "sfax": "Sfax",
+   "sousse": "Sousse",
+   "tunis": "Tunis"
+  }
+ },
+ "quality": {
+  "passed": true,
+  "max_age_months": 36,
+  "checks": [
+   {
+    "check": "licence",
+    "passed": true,
+    "value": "MIT",
+    "required": "a reviewed licence that allows derivatives"
+   },
+   {
+    "check": "rows",
+    "passed": true,
+    "value": 2830,
+    "required": ">= 1000"
+   },
+   {
+    "check": "brands",
+    "passed": true,
+    "value": 32,
+    "required": ">= 10"
+   },
+   {
+    "check": "top3_brand_share",
+    "passed": true,
+    "value": 0.362,
+    "required": "<= 0.65"
+   },
+   {
+    "check": "mileage_coverage",
+    "passed": true,
+    "value": 0.854,
+    "required": ">= 0.8"
+   },
+   {
+    "check": "price_rises_with_year",
+    "passed": true,
+    "value": 0.749,
+    "required": ">= 0.4"
+   },
+   {
+    "check": "price_falls_with_mileage",
+    "passed": true,
+    "value": -0.581,
+    "required": "<= -0.1"
+   },
+   {
+    "check": "freshness_months",
+    "passed": true,
+    "value": 27,
+    "required": "< 36"
+   }
+  ]
+ },
+ "price_quantiles": {
+  "0.05": 13798.9,
+  "0.25": 25000.0,
+  "0.5": 37600.0,
+  "0.75": 57506.0,
+  "0.95": 126864.99999999991
+ },
+ "missing_share": {
+  "trim": 1.0,
+  "mileage_km": 0.146,
+  "fuel": 0.002,
+  "engine_cc": 0.006,
+  "power_hp": 1.0,
+  "body_type": 0.197
+ },
+ "top_brands": {
+  "volkswagen": 0.142,
+  "peugeot": 0.133,
+  "citroen": 0.087,
+  "renault": 0.087,
+  "kia": 0.061,
+  "mercedes-benz": 0.061,
+  "fiat": 0.058,
+  "bmw": 0.045,
+  "ford": 0.038,
+  "hyundai": 0.03
+ }
+}

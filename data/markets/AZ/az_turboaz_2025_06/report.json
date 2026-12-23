@@ -1,0 +1,177 @@
+{
+ "steps": [
+  {
+   "step": "rows in the raw extract",
+   "rows": 8241
+  },
+  {
+   "step": "used cars, local currency",
+   "rows": 4950
+  },
+  {
+   "step": "has brand, model, year and price",
+   "rows": 4950
+  },
+  {
+   "step": "plausible year, price and mileage",
+   "rows": 4861
+  },
+  {
+   "step": "brand-new cars removed (under 100 km)",
+   "rows": 4861
+  },
+  {
+   "step": "identical ads removed",
+   "rows": 2022
+  },
+  {
+   "step": "same car at another price removed",
+   "rows": 2021
+  },
+  {
+   "step": "car models with at least 10 ads",
+   "rows": 1331
+  }
+ ],
+ "rows_before_cap": 2021,
+ "unparsed_values": {
+  "body_type": {
+   "rows": 379,
+   "top_values": {
+    "Furqon": 152,
+    "Yük maşını": 119,
+    "Dartqı": 41,
+    "Mikroavtobus": 32,
+    "Motosiklet": 20
+   }
+  }
+ },
+ "labels": {
+  "model": {
+   "(vaz) 2107": "(VAZ) 2107",
+   "(vaz) niva": "(VAZ) Niva",
+   "(vaz) priora": "(VAZ) Priora",
+   "accent": "Accent",
+   "aqua": "Aqua",
+   "astra": "Astra",
+   "avante": "Avante",
+   "c 180": "C 180",
+   "c 200": "C 200",
+   "c 220 d": "C 220 d",
+   "camry": "Camry",
+   "carnival": "Carnival",
+   "cobalt": "Cobalt",
+   "corolla": "Corolla",
+   "cruze": "Cruze",
+   "e 200": "E 200",
+   "e 220 d": "E 220 d",
+   "e 240": "E 240",
+   "elantra": "Elantra",
+   "equinox": "Equinox",
+   "forte": "Forte",
+   "fusion (north america)": "Fusion (North America)",
+   "grandeur": "Grandeur",
+   "insight": "Insight",
+   "k5": "K5",
+   "land cruiser prado": "Land Cruiser Prado",
+   "malibu": "Malibu",
+   "note": "Note",
+   "optima": "Optima",
+   "passat": "Passat",
+   "prius": "Prius",
+   "rav4": "RAV4",
+   "rio": "Rio",
+   "santa fe": "Santa Fe",
+   "sonata": "Sonata",
+   "sorento": "Sorento",
+   "sportage": "Sportage",
+   "transit": "Transit",
+   "tucson": "Tucson",
+   "vectra": "Vectra",
+   "x-trail": "X-Trail",
+   "x5": "X5"
+  },
+  "region": {
+   "baki": "Bakı",
+   "sumqayit": "Sumqayıt"
+  }
+ },
+ "quality": {
+  "passed": true,
+  "max_age_months": 36,
+  "checks": [
+   {
+    "check": "licence",
+    "passed": true,
+    "value": "MIT",
+    "required": "a reviewed licence that allows derivatives"
+   },
+   {
+    "check": "rows",
+    "passed": true,
+    "value": 1331,
+    "required": ">= 1000"
+   },
+   {
+    "check": "brands",
+    "passed": true,
+    "value": 12,
+    "required": ">= 10"
+   },
+   {
+    "check": "top3_brand_share",
+    "passed": true,
+    "value": 0.563,
+    "required": "<= 0.65"
+   },
+   {
+    "check": "mileage_coverage",
+    "passed": true,
+    "value": 0.998,
+    "required": ">= 0.8"
+   },
+   {
+    "check": "price_rises_with_year",
+    "passed": true,
+    "value": 0.79,
+    "required": ">= 0.4"
+   },
+   {
+    "check": "price_falls_with_mileage",
+    "passed": true,
+    "value": -0.609,
+    "required": "<= -0.1"
+   },
+   {
+    "check": "freshness_months",
+    "passed": true,
+    "value": 17,
+    "required": "< 36"
+   }
+  ]
+ },
+ "price_quantiles": {
+  "0.05": 7500.0,
+  "0.25": 13850.0,
+  "0.5": 21200.0,
+  "0.75": 27640.0,
+  "0.95": 41950.0
+ },
+ "missing_share": {
+  "trim": 1.0,
+  "mileage_km": 0.002,
+  "body_type": 0.049
+ },
+ "top_brands": {
+  "hyundai": 0.255,
+  "kia": 0.171,
+  "toyota": 0.137,
+  "ford": 0.095,
+  "chevrolet": 0.083,
+  "mercedes-benz": 0.064,
+  "lada": 0.047,
+  "bmw": 0.047,
+  "opel": 0.044,
+  "nissan": 0.038
+ }
+}

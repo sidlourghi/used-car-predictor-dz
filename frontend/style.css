@@ -1,10 +1,10 @@
 :root {
-  --bg: #f4f1ea;
+  --bg: #eef1f4;
   --card: #ffffff;
   --ink: #1d2a24;
   --muted: #6b746f;
-  --accent: #0f6b4a;
-  --line: #dcd8cf;
+  --accent: #0a4a9e;
+  --line: #c6ced6;
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
@@ -31,7 +31,7 @@ input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: 1p
 button { font: inherit; font-weight: 600; padding: 12px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; cursor: pointer; }
 button:disabled { opacity: 0.6; cursor: wait; }
 
-#result { margin-top: 22px; padding: 18px; border-radius: 10px; background: #eaf4ef; }
+#result { margin-top: 22px; padding: 18px; border-radius: 10px; background: #e4edf9; }
 .label { margin: 0; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
 .price { margin: 4px 0; font-size: 1.6rem; font-weight: 700; color: var(--accent); }
 .range { margin: 0 0 8px; font-weight: 600; }
@@ -43,7 +43,7 @@ footer a { color: var(--accent); }
 table { width: 100%; border-collapse: collapse; font-size: 0.85rem; margin: 10px 0 18px; }
 th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); }
 th { color: var(--muted); font-weight: 600; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.03em; }
-.tag { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.72rem; background: #eaf4ef; color: var(--accent); }
+.tag { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.72rem; background: #e4edf9; color: var(--accent); }
 .tag-archived { background: #eef1f0; color: var(--muted); }
 .tag-warning { background: #fdf3e2; color: #8a5a00; }
 h2 { font-size: 1rem; margin: 22px 0 4px; }

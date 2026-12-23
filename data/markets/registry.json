@@ -1,0 +1,4542 @@
+{
+ "schema_version": 1,
+ "markets": {
+  "FR": {
+   "active_dataset": "fr_automarketapi_2026_10",
+   "active_model": "fr_automarketapi_2026_10-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:11:57+00:00"
+  },
+  "ES": {
+   "active_dataset": "es_automarketapi_2026_10",
+   "active_model": "es_automarketapi_2026_10-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:11:56+00:00"
+  },
+  "IT": {
+   "active_dataset": "it_automarketapi_2026_10",
+   "active_model": "it_automarketapi_2026_10-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:12:30+00:00"
+  },
+  "DE": {
+   "active_dataset": "de_automarketapi_2026_10",
+   "active_model": "de_automarketapi_2026_10-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:15:48+00:00"
+  },
+  "BE": {
+   "active_dataset": "be_automarketapi_2026_10",
+   "active_model": "be_automarketapi_2026_10-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:14:49+00:00"
+  },
+  "NL": {
+   "active_dataset": "nl_automarketapi_2026_10",
+   "active_model": "nl_automarketapi_2026_10-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:16:46+00:00"
+  },
+  "AT": {
+   "active_dataset": "at_automarketapi_2026_10",
+   "active_model": "at_automarketapi_2026_10-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:21:43+00:00"
+  },
+  "CH": {
+   "active_dataset": "ch_autolina_2026_11",
+   "active_model": "ch_autolina_2026_11-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:21:43+00:00"
+  },
+  "FI": {
+   "active_dataset": "fi_nordic_2026_12",
+   "active_model": "fi_nordic_2026_12-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:21:54+00:00"
+  },
+  "KR": {
+   "active_dataset": "kr_encar_2026_12",
+   "active_model": "kr_encar_2026_12-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:22:31+00:00"
+  },
+  "GB": {
+   "active_dataset": "gb_autotrader_2026_10",
+   "active_model": "gb_autotrader_2026_10-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:22:46+00:00"
+  },
+  "TR": {
+   "active_dataset": "tr_used_2026_04",
+   "active_model": "tr_used_2026_04-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:22:25+00:00"
+  },
+  "EG": {
+   "active_dataset": "eg_classifieds_2026_08",
+   "active_model": "eg_classifieds_2026_08-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:22:42+00:00"
+  },
+  "TN": {
+   "active_dataset": null,
+   "active_model": null,
+   "history": []
+  },
+  "SA": {
+   "active_dataset": "sa_used_2026_11",
+   "active_model": "sa_used_2026_11-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:23:06+00:00"
+  },
+  "IN": {
+   "active_dataset": "in_used_2024_11",
+   "active_model": "in_used_2024_11-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:23:12+00:00"
+  },
+  "MA": {
+   "active_dataset": "ma_avito_2025_04",
+   "active_model": "ma_avito_2025_04-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:23:21+00:00"
+  },
+  "ID": {
+   "active_dataset": null,
+   "active_model": null,
+   "history": []
+  },
+  "RS": {
+   "active_dataset": "rs_used_2024_10",
+   "active_model": "rs_used_2024_10-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:23:30+00:00"
+  },
+  "PK": {
+   "active_dataset": null,
+   "active_model": null,
+   "history": []
+  },
+  "AZ": {
+   "active_dataset": null,
+   "active_model": null,
+   "history": []
+  },
+  "AU": {
+   "active_dataset": "au_used_2025_03",
+   "active_model": "au_used_2025_03-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:23:54+00:00"
+  },
+  "BD": {
+   "active_dataset": null,
+   "active_model": null,
+   "history": []
+  },
+  "PL": {
+   "active_dataset": "pl_otomoto_2026_10",
+   "active_model": "pl_otomoto_2026_10-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:24:27+00:00"
+  },
+  "US": {
+   "active_dataset": "us_carscom_2026_10",
+   "active_model": "us_carscom_2026_10-m1",
+   "history": [],
+   "activated_at": "2026-12-23T21:24:34+00:00"
+  }
+ },
+ "datasets": {
+  "fr_automarketapi_2026_10": {
+   "id": "fr_automarketapi_2026_10",
+   "country": "FR",
+   "version": "2026-10",
+   "title": "European Used Car Market (2M+ listings): France rows",
+   "publisher": "AutoMarketAPI (KTHESAT STUDIO)",
+   "landing_url": "https://huggingface.co/datasets/KTHESAT/european-used-car-market-2m-listings",
+   "licence": "CC-BY-NC-SA-4.0",
+   "licence_note": "",
+   "non_commercial": true,
+   "upstream": "AutoScout24",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "81e37434c013672a68290e062b02664cc23e4bc61cf7284c2422354a03b50807",
+   "snapshot_date": "2026-10-15",
+   "snapshot_basis": "latest last_verified_at in the file",
+   "currency": "EUR",
+   "region_kind": null,
+   "limitations": [
+    "No region and no engine size in the source.",
+    "Dealer listings dominate; private sales are under-represented."
+   ],
+   "raw_rows": 65032,
+   "clean_rows": 54200,
+   "year_range": [
+    2016,
+    2026
+   ],
+   "report": "data/markets/FR/fr_automarketapi_2026_10/report.json",
+   "clean": "data/markets/FR/fr_automarketapi_2026_10/clean.parquet",
+   "clean_sha256": "a4cf1bd0a098d9a8cfdf226b929465a5fb3d8ee628255e6f351eccd437f57903",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-NC-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 54200,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 56,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.353,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.995,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.748,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.781,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 2,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:49+00:00"
+  },
+  "es_automarketapi_2026_10": {
+   "id": "es_automarketapi_2026_10",
+   "country": "ES",
+   "version": "2026-10",
+   "title": "European Used Car Market (2M+ listings): Spain rows",
+   "publisher": "AutoMarketAPI (KTHESAT STUDIO)",
+   "landing_url": "https://huggingface.co/datasets/KTHESAT/european-used-car-market-2m-listings",
+   "licence": "CC-BY-NC-SA-4.0",
+   "licence_note": "",
+   "non_commercial": true,
+   "upstream": "AutoScout24",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "81e37434c013672a68290e062b02664cc23e4bc61cf7284c2422354a03b50807",
+   "snapshot_date": "2026-10-15",
+   "snapshot_basis": "latest last_verified_at in the file",
+   "currency": "EUR",
+   "region_kind": null,
+   "limitations": [
+    "No region and no engine size in the source.",
+    "Dealer listings dominate; private sales are under-represented."
+   ],
+   "raw_rows": 99187,
+   "clean_rows": 59461,
+   "year_range": [
+    2016,
+    2026
+   ],
+   "report": "data/markets/ES/es_automarketapi_2026_10/report.json",
+   "clean": "data/markets/ES/es_automarketapi_2026_10/clean.parquet",
+   "clean_sha256": "20b5c62a424a6e54531e58db54e5e21b2ef7115f69336a87dd13d026e6df64da",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-NC-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 59461,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 59,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.286,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.998,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.723,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.711,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 2,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:50+00:00"
+  },
+  "it_automarketapi_2026_10": {
+   "id": "it_automarketapi_2026_10",
+   "country": "IT",
+   "version": "2026-10",
+   "title": "European Used Car Market (2M+ listings): Italy rows",
+   "publisher": "AutoMarketAPI (KTHESAT STUDIO)",
+   "landing_url": "https://huggingface.co/datasets/KTHESAT/european-used-car-market-2m-listings",
+   "licence": "CC-BY-NC-SA-4.0",
+   "licence_note": "",
+   "non_commercial": true,
+   "upstream": "AutoScout24",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "81e37434c013672a68290e062b02664cc23e4bc61cf7284c2422354a03b50807",
+   "snapshot_date": "2026-10-15",
+   "snapshot_basis": "latest last_verified_at in the file",
+   "currency": "EUR",
+   "region_kind": null,
+   "limitations": [
+    "No region and no engine size in the source.",
+    "Dealer listings dominate; private sales are under-represented."
+   ],
+   "raw_rows": 182382,
+   "clean_rows": 98861,
+   "year_range": [
+    2016,
+    2026
+   ],
+   "report": "data/markets/IT/it_automarketapi_2026_10/report.json",
+   "clean": "data/markets/IT/it_automarketapi_2026_10/clean.parquet",
+   "clean_sha256": "cf10a004cd98d2d1f5810b34a5d928be30090ac2917e08ad30dbe6f0bf3be988",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-NC-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 98861,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 68,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.343,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.997,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.727,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.741,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 2,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:50+00:00"
+  },
+  "de_automarketapi_2026_10": {
+   "id": "de_automarketapi_2026_10",
+   "country": "DE",
+   "version": "2026-10",
+   "title": "European Used Car Market (2M+ listings): Germany rows",
+   "publisher": "AutoMarketAPI (KTHESAT STUDIO)",
+   "landing_url": "https://huggingface.co/datasets/KTHESAT/european-used-car-market-2m-listings",
+   "licence": "CC-BY-NC-SA-4.0",
+   "licence_note": "",
+   "non_commercial": true,
+   "upstream": "AutoScout24",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "81e37434c013672a68290e062b02664cc23e4bc61cf7284c2422354a03b50807",
+   "snapshot_date": "2026-10-15",
+   "snapshot_basis": "latest last_verified_at in the file",
+   "currency": "EUR",
+   "region_kind": null,
+   "limitations": [
+    "No region and no engine size in the source.",
+    "Dealer listings dominate; private sales are under-represented."
+   ],
+   "raw_rows": 369646,
+   "clean_rows": 98867,
+   "year_range": [
+    2016,
+    2026
+   ],
+   "report": "data/markets/DE/de_automarketapi_2026_10/report.json",
+   "clean": "data/markets/DE/de_automarketapi_2026_10/clean.parquet",
+   "clean_sha256": "55240e491d7b68d56876593c3ee9bb3e41753c086739240c76abb51599eb4c18",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-NC-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 98867,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 65,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.384,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.998,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.763,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.768,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 2,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:51+00:00"
+  },
+  "be_automarketapi_2026_10": {
+   "id": "be_automarketapi_2026_10",
+   "country": "BE",
+   "version": "2026-10",
+   "title": "European Used Car Market (2M+ listings): Belgium rows",
+   "publisher": "AutoMarketAPI (KTHESAT STUDIO)",
+   "landing_url": "https://huggingface.co/datasets/KTHESAT/european-used-car-market-2m-listings",
+   "licence": "CC-BY-NC-SA-4.0",
+   "licence_note": "",
+   "non_commercial": true,
+   "upstream": "AutoScout24",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "81e37434c013672a68290e062b02664cc23e4bc61cf7284c2422354a03b50807",
+   "snapshot_date": "2026-10-15",
+   "snapshot_basis": "latest last_verified_at in the file",
+   "currency": "EUR",
+   "region_kind": null,
+   "limitations": [
+    "No region and no engine size in the source.",
+    "Dealer listings dominate; private sales are under-represented."
+   ],
+   "raw_rows": 87533,
+   "clean_rows": 73956,
+   "year_range": [
+    2016,
+    2026
+   ],
+   "report": "data/markets/BE/be_automarketapi_2026_10/report.json",
+   "clean": "data/markets/BE/be_automarketapi_2026_10/clean.parquet",
+   "clean_sha256": "2a705ada8a9dad990c477ba2d9458fc9fb3606a11cf54aa24575df37a1a4182a",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-NC-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 73956,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 61,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.335,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.998,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.799,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.794,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 2,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:51+00:00"
+  },
+  "nl_automarketapi_2026_10": {
+   "id": "nl_automarketapi_2026_10",
+   "country": "NL",
+   "version": "2026-10",
+   "title": "European Used Car Market (2M+ listings): Netherlands rows",
+   "publisher": "AutoMarketAPI (KTHESAT STUDIO)",
+   "landing_url": "https://huggingface.co/datasets/KTHESAT/european-used-car-market-2m-listings",
+   "licence": "CC-BY-NC-SA-4.0",
+   "licence_note": "",
+   "non_commercial": true,
+   "upstream": "AutoScout24",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "81e37434c013672a68290e062b02664cc23e4bc61cf7284c2422354a03b50807",
+   "snapshot_date": "2026-10-15",
+   "snapshot_basis": "latest last_verified_at in the file",
+   "currency": "EUR",
+   "region_kind": null,
+   "limitations": [
+    "No region and no engine size in the source.",
+    "Dealer listings dominate; private sales are under-represented."
+   ],
+   "raw_rows": 165199,
+   "clean_rows": 99000,
+   "year_range": [
+    2016,
+    2026
+   ],
+   "report": "data/markets/NL/nl_automarketapi_2026_10/report.json",
+   "clean": "data/markets/NL/nl_automarketapi_2026_10/clean.parquet",
+   "clean_sha256": "23da2f89216724b9902f65ba03fed5e1c079dbcb383333f81ee06fc48effc9f2",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-NC-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 99000,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 58,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.305,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.999,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.797,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.791,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 2,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:51+00:00"
+  },
+  "at_automarketapi_2026_10": {
+   "id": "at_automarketapi_2026_10",
+   "country": "AT",
+   "version": "2026-10",
+   "title": "European Used Car Market (2M+ listings): Austria rows",
+   "publisher": "AutoMarketAPI (KTHESAT STUDIO)",
+   "landing_url": "https://huggingface.co/datasets/KTHESAT/european-used-car-market-2m-listings",
+   "licence": "CC-BY-NC-SA-4.0",
+   "licence_note": "",
+   "non_commercial": true,
+   "upstream": "AutoScout24",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "81e37434c013672a68290e062b02664cc23e4bc61cf7284c2422354a03b50807",
+   "snapshot_date": "2026-10-15",
+   "snapshot_basis": "latest last_verified_at in the file",
+   "currency": "EUR",
+   "region_kind": null,
+   "limitations": [
+    "No region and no engine size in the source.",
+    "Dealer listings dominate; private sales are under-represented."
+   ],
+   "raw_rows": 85419,
+   "clean_rows": 61404,
+   "year_range": [
+    2016,
+    2026
+   ],
+   "report": "data/markets/AT/at_automarketapi_2026_10/report.json",
+   "clean": "data/markets/AT/at_automarketapi_2026_10/clean.parquet",
+   "clean_sha256": "39177bfaaf4b6b9ff911f66c716217bd363a2fb74348246c3e121bbd1d2e8175",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-NC-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 61404,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 56,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.385,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.998,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.819,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.8,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 2,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:52+00:00"
+  },
+  "ch_autolina_2026_11": {
+   "id": "ch_autolina_2026_11",
+   "country": "CH",
+   "version": "2026-11",
+   "title": "Switzerland Used Car Market (Autolina, 115K listings)",
+   "publisher": "AutoMarketAPI (KTHESAT STUDIO)",
+   "landing_url": "https://huggingface.co/datasets/KTHESAT/switzerland-used-car-market-autolina",
+   "licence": "CC-BY-NC-SA-4.0",
+   "licence_note": "Published by AutoMarketAPI (KTHESAT STUDIO) as CC BY 4.0 on Hugging Face and as CC BY-NC-SA 4.0 on Kaggle. The stricter terms are applied here.",
+   "non_commercial": true,
+   "upstream": "Autolina.ch",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "c9143be10fa18f1dc919f29eba1511ee6cdec26f0f9ddd1efa99f6d0e640404d",
+   "snapshot_date": "2026-11-01",
+   "snapshot_basis": "latest last_seen in the file",
+   "currency": "CHF",
+   "region_kind": "canton",
+   "limitations": [
+    "Fuel and gearbox are not in the source; engine size and power stand in for them."
+   ],
+   "raw_rows": 115222,
+   "clean_rows": 77168,
+   "year_range": [
+    1991,
+    2027
+   ],
+   "report": "data/markets/CH/ch_autolina_2026_11/report.json",
+   "clean": "data/markets/CH/ch_autolina_2026_11/clean.parquet",
+   "clean_sha256": "78001777893bca2c3dacf2e6333794345b9bdf671540459567ea9b65071a6f9e",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-NC-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 77168,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 61,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.344,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.986,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.831,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.83,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 1,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:53+00:00"
+  },
+  "fi_nordic_2026_12": {
+   "id": "fi_nordic_2026_12",
+   "country": "FI",
+   "version": "2026-12",
+   "title": "Nordic Used Car Market: Finland rows",
+   "publisher": "AutoMarketAPI (KTHESAT STUDIO)",
+   "landing_url": "https://huggingface.co/datasets/KTHESAT/nordic-used-car-market-dataset",
+   "licence": "CC-BY-NC-SA-4.0",
+   "licence_note": "Published by AutoMarketAPI (KTHESAT STUDIO) as CC BY 4.0 on Hugging Face and as CC BY-NC-SA 4.0 on Kaggle. The stricter terms are applied here.",
+   "non_commercial": true,
+   "upstream": "Nettiauto, Autotalli, Saka",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "5042bf692534bc418e4d9dc4a17fde04049e7e743f6a8b4c916b95efe5d6e1e4",
+   "snapshot_date": "2026-12-12",
+   "snapshot_basis": "stated by the publisher",
+   "currency": "EUR",
+   "region_kind": null,
+   "limitations": [
+    "Cars from 2017 onwards only."
+   ],
+   "raw_rows": 51676,
+   "clean_rows": 47193,
+   "year_range": [
+    2017,
+    2026
+   ],
+   "report": "data/markets/FI/fi_nordic_2026_12/report.json",
+   "clean": "data/markets/FI/fi_nordic_2026_12/clean.parquet",
+   "clean_sha256": "736598ace012096b2980e05c1ffce2a187fd0c5873f71ff0ba3936cf65840f1e",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-NC-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 47193,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 42,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.33,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.999,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.779,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.809,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 0,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:53+00:00"
+  },
+  "kr_encar_2026_12": {
+   "id": "kr_encar_2026_12",
+   "country": "KR",
+   "version": "2026-12",
+   "title": "South Korea Used Cars Delisted Dataset (Encar, 249K)",
+   "publisher": "AutoMarketAPI (KTHESAT STUDIO)",
+   "landing_url": "https://huggingface.co/datasets/KTHESAT/south-korea-used-cars-encar-delisted",
+   "licence": "CC-BY-NC-SA-4.0",
+   "licence_note": "Published by AutoMarketAPI (KTHESAT STUDIO) as CC BY-NC 4.0 on Hugging Face and as CC BY-NC-SA 4.0 on Kaggle. The stricter terms are applied here.",
+   "non_commercial": true,
+   "upstream": "Encar",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "9813480be9c14c50ff6ea0b4ba88cb96f93149ecf3e728c840a2cabd579341c2",
+   "snapshot_date": "2026-12-08",
+   "snapshot_basis": "latest delisted_at in the file",
+   "currency": "KRW",
+   "region_kind": null,
+   "limitations": [
+    "Ads that were taken down between September and December 2026: the last asking price, not the sale price."
+   ],
+   "raw_rows": 249248,
+   "clean_rows": 99516,
+   "year_range": [
+    1994,
+    2026
+   ],
+   "report": "data/markets/KR/kr_encar_2026_12/report.json",
+   "clean": "data/markets/KR/kr_encar_2026_12/clean.parquet",
+   "clean_sha256": "c24541f2299f23d06ec679f77b4e92503cb6390a8dd5194c81fb912625d9b51f",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-NC-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 99516,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 36,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.616,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 1.0,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.811,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.777,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 0,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:53+00:00"
+  },
+  "gb_autotrader_2026_10": {
+   "id": "gb_autotrader_2026_10",
+   "country": "GB",
+   "version": "2026-10",
+   "title": "UK Used Car Market (AutoTrader, 480K listings)",
+   "publisher": "AutoMarketAPI (KTHESAT STUDIO)",
+   "landing_url": "https://huggingface.co/datasets/KTHESAT/uk-used-car-market-autotrader",
+   "licence": "CC-BY-NC-SA-4.0",
+   "licence_note": "Published by AutoMarketAPI (KTHESAT STUDIO) as CC BY 4.0 on Hugging Face and as CC BY-NC-SA 4.0 on Kaggle. The stricter terms are applied here.",
+   "non_commercial": true,
+   "upstream": "AutoTrader UK",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "73e9fec53707e2e210e5ddd8dc075517488052caddde8d6c15fddad2292b0231",
+   "snapshot_date": "2026-10-17",
+   "snapshot_basis": "first_seen_at / last_checked_at in the file",
+   "currency": "GBP",
+   "region_kind": "county",
+   "limitations": [],
+   "raw_rows": 479975,
+   "clean_rows": 98310,
+   "year_range": [
+    1991,
+    2026
+   ],
+   "report": "data/markets/GB/gb_autotrader_2026_10/report.json",
+   "clean": "data/markets/GB/gb_autotrader_2026_10/clean.parquet",
+   "clean_sha256": "00d14f0dc92558e78312db8ff9663a4453a45d7e173a41338f3435d6a3c5f189",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-NC-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 98310,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 60,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.261,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 1.0,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.836,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.815,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 2,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:54+00:00"
+  },
+  "tr_used_2026_04": {
+   "id": "tr_used_2026_04",
+   "country": "TR",
+   "version": "2026-04",
+   "title": "Turkey Used Car Prices - April 2026",
+   "publisher": "oguzarar (Kaggle)",
+   "landing_url": "https://www.kaggle.com/datasets/oguzarar/turkey-used-car-prices-april-2026",
+   "licence": "CC-BY-SA-4.0",
+   "licence_note": "",
+   "non_commercial": false,
+   "upstream": "not stated by the publisher",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "e28424b85db44728afcce2d2e4e7e9049d49300da444dc3f8bd6403840f547d4",
+   "snapshot_date": "2026-04-15",
+   "snapshot_basis": "publication date on the dataset page (no date column in the file)",
+   "currency": "TRY",
+   "region_kind": "province",
+   "limitations": [
+    "Inflation is above 30% a year: prices date quickly."
+   ],
+   "raw_rows": 53514,
+   "clean_rows": 52656,
+   "year_range": [
+    1991,
+    2026
+   ],
+   "report": "data/markets/TR/tr_used_2026_04/report.json",
+   "clean": "data/markets/TR/tr_used_2026_04/clean.parquet",
+   "clean_sha256": "12d0088eca3ae465ead9059073e292290f743fac93024dd62560674e130fda47",
+   "quality": {
+    "passed": true,
+    "max_age_months": 12,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 52656,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 37,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.397,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 1.0,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.715,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.691,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 8,
+      "required": "< 12"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:54+00:00"
+  },
+  "eg_classifieds_2026_08": {
+   "id": "eg_classifieds_2026_08",
+   "country": "EG",
+   "version": "2026-08",
+   "title": "Egypt Used Cars Dataset (until Aug 2026)",
+   "publisher": "horiaradwan (Kaggle)",
+   "landing_url": "https://www.kaggle.com/datasets/horiaradwan/egypt-used-cars-until-aug-2026",
+   "licence": "Apache-2.0",
+   "licence_note": "",
+   "non_commercial": false,
+   "upstream": "Hatla2ee, ContactCars, Dubizzle Egypt",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "c68a2acb1db12082e3cf4f2b9aeca0cf4660ed23e0160c107bda43efb02fc4ed",
+   "snapshot_date": "2026-08-11",
+   "snapshot_basis": "scraped_at in the file",
+   "currency": "EGP",
+   "region_kind": "governorate",
+   "limitations": [
+    "Engine size is missing for 74% of the ads, so it is not used."
+   ],
+   "raw_rows": 24857,
+   "clean_rows": 19399,
+   "year_range": [
+    1991,
+    2027
+   ],
+   "report": "data/markets/EG/eg_classifieds_2026_08/report.json",
+   "clean": "data/markets/EG/eg_classifieds_2026_08/clean.parquet",
+   "clean_sha256": "e413c6be2db9a322c471af27d5607ff7816e14ec84e5570d64eecb171b90b7c4",
+   "quality": {
+    "passed": true,
+    "max_age_months": 12,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "Apache-2.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 19399,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 46,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.263,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.928,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.822,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.623,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 4,
+      "required": "< 12"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:54+00:00"
+  },
+  "tn_used_2024_09": {
+   "id": "tn_used_2024_09",
+   "country": "TN",
+   "version": "2024-09",
+   "title": "Tunisian Used Cars Data",
+   "publisher": "yosrizayani (Kaggle)",
+   "landing_url": "https://www.kaggle.com/datasets/yosrizayani/tunisian-used-cars-data",
+   "licence": "MIT",
+   "licence_note": "",
+   "non_commercial": false,
+   "upstream": "not stated by the publisher",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "4adb72fffcb1d3729728b96135eae129844ffa23b944beadb82d6a29233f5afe",
+   "snapshot_date": "2024-09-07",
+   "snapshot_basis": "publication date on the dataset page (no date column in the file)",
+   "currency": "TND",
+   "region_kind": "governorate",
+   "limitations": [],
+   "raw_rows": 5395,
+   "clean_rows": 2830,
+   "year_range": [
+    1989,
+    2024
+   ],
+   "report": "data/markets/TN/tn_used_2024_09/report.json",
+   "clean": "data/markets/TN/tn_used_2024_09/clean.parquet",
+   "clean_sha256": "3c956208dc9e2b6af5bd250732c1232403373453c48fc093d8842a0c0327cc97",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "MIT",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 2830,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 32,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.362,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.854,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.749,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.581,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 27,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:55+00:00"
+  },
+  "sa_used_2026_11": {
+   "id": "sa_used_2026_11",
+   "country": "SA",
+   "version": "2026-11",
+   "title": "Saudi cars market dataset",
+   "publisher": "mohamedelbaz2010 (Kaggle)",
+   "landing_url": "https://www.kaggle.com/datasets/mohamedelbaz2010/saudi-cars-market-dataset",
+   "licence": "CC-BY-SA-4.0",
+   "licence_note": "",
+   "non_commercial": false,
+   "upstream": "not stated by the publisher",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "d1a6c0ff937ffe6ce85c006b2f68db4ecf4e623f826684b9e5e13f8e4cd12e9d",
+   "snapshot_date": "2026-11-15",
+   "snapshot_basis": "publication date on the dataset page (no date column in the file)",
+   "currency": "SAR",
+   "region_kind": null,
+   "limitations": [],
+   "raw_rows": 3543,
+   "clean_rows": 2224,
+   "year_range": [
+    2017,
+    2026
+   ],
+   "report": "data/markets/SA/sa_used_2026_11/report.json",
+   "clean": "data/markets/SA/sa_used_2026_11/clean.parquet",
+   "clean_sha256": "0b93e905026daf9b6bac985bce31ae8c52e4badc89c6ffeafa10f364404370bb",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 2224,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 18,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.622,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.999,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.595,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.601,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 1,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:55+00:00"
+  },
+  "in_used_2024_11": {
+   "id": "in_used_2024_11",
+   "country": "IN",
+   "version": "2024-11",
+   "title": "Indian Used Cars Dataset (15K listings)",
+   "publisher": "vanshhala (Kaggle)",
+   "landing_url": "https://www.kaggle.com/datasets/vanshhala/used-car-dataset",
+   "licence": "CC0-1.0",
+   "licence_note": "",
+   "non_commercial": false,
+   "upstream": "not stated by the publisher",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "030c865833012850f61f5f7e99a466f7d7ea50877fb102e243a489775a0f29c9",
+   "snapshot_date": "2024-12-01",
+   "snapshot_basis": "PostedDate in the file (88% November 2024)",
+   "currency": "INR",
+   "region_kind": null,
+   "limitations": [
+    "CNG and hybrid cars share one category in the source.",
+    "The publisher added engine size and region afterwards ('enriched'), so neither is used.",
+    "The publisher blanked about 2.5% of the mileage, fuel and gearbox values on purpose."
+   ],
+   "raw_rows": 14993,
+   "clean_rows": 12954,
+   "year_range": [
+    1994,
+    2024
+   ],
+   "report": "data/markets/IN/in_used_2024_11/report.json",
+   "clean": "data/markets/IN/in_used_2024_11/clean.parquet",
+   "clean_sha256": "5ac550bcd0c48b7ed783cd88780fbae9ecfd07157bddf14e3499d851434a1e5c",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC0-1.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 12954,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 27,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.589,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.963,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.764,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.383,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 24,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:55+00:00"
+  },
+  "ma_avito_2025_04": {
+   "id": "ma_avito_2025_04",
+   "country": "MA",
+   "version": "2025-04",
+   "title": "Car listings in Morocco",
+   "publisher": "abderrahmanechakir (Kaggle)",
+   "landing_url": "https://www.kaggle.com/datasets/abderrahmanechakir/car-listings-in-morocco",
+   "licence": "Apache-2.0",
+   "licence_note": "Tagged Apache 2.0, but the description adds 'for educational and research purposes only'. Used on those terms.",
+   "non_commercial": false,
+   "upstream": "Avito.ma",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "ac1157322e468e9ab9d0b5c093dd20ab20ca4c3eb6a6709277ceafcadc301985",
+   "snapshot_date": "2025-04-01",
+   "snapshot_basis": "scrape date stated by the publisher (04/01/2025)",
+   "currency": "MAD",
+   "region_kind": null,
+   "limitations": [
+    "Mileage is published as a range; the midpoint is used.",
+    "No region in a usable form."
+   ],
+   "raw_rows": 99506,
+   "clean_rows": 55793,
+   "year_range": [
+    1990,
+    2025
+   ],
+   "report": "data/markets/MA/ma_avito_2025_04/report.json",
+   "clean": "data/markets/MA/ma_avito_2025_04/clean.parquet",
+   "clean_sha256": "8b8272972ac07d201bdd267b016e8956879203aa7ffef0158814fe61f92b915b",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "Apache-2.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 55793,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 48,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.323,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 1.0,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.782,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.319,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 20,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:55+00:00"
+  },
+  "id_mobil123_2026_08": {
+   "id": "id_mobil123_2026_08",
+   "country": "ID",
+   "version": "2026-08",
+   "title": "Indonesian marketplace data: Mobil123 rows",
+   "publisher": "Thania & Oktavia (Zenodo, research dataset)",
+   "landing_url": "https://zenodo.org/records/21792616",
+   "licence": "CC-BY-4.0",
+   "licence_note": "",
+   "non_commercial": false,
+   "upstream": "Mobil123 (the OLX rows lack mileage in 66% of cases and are not used)",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "e1070cc3a405a6e56b3c48df556b0b29a3cad4ffa3a4827f98244a33d5a80b37",
+   "snapshot_date": "2026-08-04",
+   "snapshot_basis": "publication date; ads collected 2025-2026",
+   "currency": "IDR",
+   "region_kind": "city",
+   "limitations": [
+    "Greater Jakarta only, and mostly the few brands the study covered."
+   ],
+   "raw_rows": 9827,
+   "clean_rows": 6292,
+   "year_range": [
+    1992,
+    2025
+   ],
+   "report": "data/markets/ID/id_mobil123_2026_08/report.json",
+   "clean": "data/markets/ID/id_mobil123_2026_08/clean.parquet",
+   "clean_sha256": "3a5517dee8e65061db4f51676a8dd1956e2a173cbbe00eb494fb88c95ad30ceb",
+   "quality": {
+    "passed": false,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 6292,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 14,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": false,
+      "value": 0.707,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 1.0,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.862,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.648,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 4,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:55+00:00"
+  },
+  "rs_used_2024_10": {
+   "id": "rs_used_2024_10",
+   "country": "RS",
+   "version": "2024-10",
+   "title": "Car Price Prediction 2024 (Serbia)",
+   "publisher": "mmakarovlab (Kaggle)",
+   "landing_url": "https://www.kaggle.com/datasets/mmakarovlab/serbia-car-sales-prices",
+   "licence": "MIT",
+   "licence_note": "",
+   "non_commercial": false,
+   "upstream": "an online marketplace the publisher does not name",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "5f0daece4f238c11781f6edf4285baad64dde7fe248244f63aba0b87e4ee8ee2",
+   "snapshot_date": "2024-10-09",
+   "snapshot_basis": "publication date on the dataset page (no date column in the file)",
+   "currency": "EUR",
+   "region_kind": null,
+   "limitations": [
+    "Serbian ads are priced in euros, not dinars."
+   ],
+   "raw_rows": 8413,
+   "clean_rows": 6478,
+   "year_range": [
+    1989,
+    2024
+   ],
+   "report": "data/markets/RS/rs_used_2024_10/report.json",
+   "clean": "data/markets/RS/rs_used_2024_10/clean.parquet",
+   "clean_sha256": "52cca569a2542a6d9699eab1ac1af06b63ae636a01d69b0637d02607d2c1457d",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "MIT",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 6478,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 31,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.37,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.992,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.795,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.299,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 26,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:55+00:00"
+  },
+  "pk_used_2025_06": {
+   "id": "pk_used_2025_06",
+   "country": "PK",
+   "version": "2025-06",
+   "title": "Pakistan Used Cars 2025",
+   "publisher": "zainmahmod (Kaggle)",
+   "landing_url": "https://www.kaggle.com/datasets/zainmahmod/pakistan-used-cars-2025",
+   "licence": "MIT",
+   "licence_note": "",
+   "non_commercial": false,
+   "upstream": "PakWheels",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "73f11484b4798a5a2204900be90148c2284e4bfdd942b40db0d56beb3aaa5275",
+   "snapshot_date": "2025-06-30",
+   "snapshot_basis": "LastUpdated in the file",
+   "currency": "PKR",
+   "region_kind": null,
+   "limitations": [],
+   "raw_rows": 2938,
+   "clean_rows": 2432,
+   "year_range": [
+    1990,
+    2025
+   ],
+   "report": "data/markets/PK/pk_used_2025_06/report.json",
+   "clean": "data/markets/PK/pk_used_2025_06/clean.parquet",
+   "clean_sha256": "2b64dd7c8b7d3f241f738e825679484a54674e4a5504d0f8cf624211a58806ea",
+   "quality": {
+    "passed": false,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "MIT",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 2432,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 14,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": false,
+      "value": 0.823,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.989,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.884,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.643,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 17,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:55+00:00"
+  },
+  "az_turboaz_2025_06": {
+   "id": "az_turboaz_2025_06",
+   "country": "AZ",
+   "version": "2025-06",
+   "title": "Turbo.az cars dataset",
+   "publisher": "fuadibrahimli (Kaggle)",
+   "landing_url": "https://www.kaggle.com/datasets/fuadibrahimli/turbo-azcar-marketplace-cars-dataset",
+   "licence": "MIT",
+   "licence_note": "",
+   "non_commercial": false,
+   "upstream": "Turbo.az",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "006ec249df0757df06db1e45ef67c0de2c3cccc56cf63a180ee00484a3f6aa98",
+   "snapshot_date": "2025-06-26",
+   "snapshot_basis": "publication date on the dataset page (no date column in the file)",
+   "currency": "AZN",
+   "region_kind": "city",
+   "limitations": [
+    "Only ads priced in manat; USD and EUR ads are left out."
+   ],
+   "raw_rows": 8241,
+   "clean_rows": 1331,
+   "year_range": [
+    1990,
+    2025
+   ],
+   "report": "data/markets/AZ/az_turboaz_2025_06/report.json",
+   "clean": "data/markets/AZ/az_turboaz_2025_06/clean.parquet",
+   "clean_sha256": "e21984b817d3e62ab1743b8fd7331dcc8c02991a8e2ff7e97d51fc4de2475909",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "MIT",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 1331,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 12,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.563,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.998,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.79,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.609,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 17,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:55+00:00"
+  },
+  "au_used_2025_03": {
+   "id": "au_used_2025_03",
+   "country": "AU",
+   "version": "2025-03",
+   "title": "Car Prices in Australia",
+   "publisher": "misganawtboltana (Kaggle)",
+   "landing_url": "https://www.kaggle.com/datasets/misganawtboltana/australian-cars-for-sale",
+   "licence": "CC-BY-SA-4.0",
+   "licence_note": "",
+   "non_commercial": false,
+   "upstream": "Drive.com.au",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "b61538a3a1127cb058c879c0708da791eae2cf17b212e2592942aa5dcc1585c2",
+   "snapshot_date": "2025-03-23",
+   "snapshot_basis": "publication date on the dataset page (no date column in the file)",
+   "currency": "AUD",
+   "region_kind": "state",
+   "limitations": [],
+   "raw_rows": 25584,
+   "clean_rows": 13135,
+   "year_range": [
+    1994,
+    2025
+   ],
+   "report": "data/markets/AU/au_used_2025_03/report.json",
+   "clean": "data/markets/AU/au_used_2025_03/clean.parquet",
+   "clean_sha256": "401e0340e001262c1a2c06e6059ad45ecf3d0268fc95ce1f3af4c81ea2d34964",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 13135,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 37,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.35,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.995,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.827,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.812,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 21,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:56+00:00"
+  },
+  "bd_bikroy_2025_07": {
+   "id": "bd_bikroy_2025_07",
+   "country": "BD",
+   "version": "2025-07",
+   "title": "Bikroy Car Price Prediction",
+   "publisher": "taeefnajib (Kaggle)",
+   "landing_url": "https://www.kaggle.com/datasets/taeefnajib/bikroy-car-price-prediction",
+   "licence": "MIT",
+   "licence_note": "",
+   "non_commercial": false,
+   "upstream": "Bikroy.com",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "2529f2c4b0a1f82b4e2897e0981484e90ea78e9069f2ac53376ab56ce3f4b02c",
+   "snapshot_date": "2025-08-01",
+   "snapshot_basis": "posted_on in the file",
+   "currency": "BDT",
+   "region_kind": "city",
+   "limitations": [],
+   "raw_rows": 10042,
+   "clean_rows": 8977,
+   "year_range": [
+    1990,
+    2026
+   ],
+   "report": "data/markets/BD/bd_bikroy_2025_07/report.json",
+   "clean": "data/markets/BD/bd_bikroy_2025_07/clean.parquet",
+   "clean_sha256": "541c2192d5b4e5fa548873fda5aa9d3f540312884a371ea40be610028b3a7567",
+   "quality": {
+    "passed": false,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "MIT",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 8977,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": false,
+      "value": 8,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": false,
+      "value": 0.979,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 1.0,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.718,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.443,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 16,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:56+00:00"
+  },
+  "pl_otomoto_2026_10": {
+   "id": "pl_otomoto_2026_10",
+   "country": "PL",
+   "version": "2026-10",
+   "title": "Poland Used Car Market (Otomoto, 290K listings)",
+   "publisher": "AutoMarketAPI (KTHESAT STUDIO)",
+   "landing_url": "https://huggingface.co/datasets/KTHESAT/poland-used-car-market-otomoto",
+   "licence": "CC-BY-NC-SA-4.0",
+   "licence_note": "Published by AutoMarketAPI (KTHESAT STUDIO) as CC BY 4.0 on Hugging Face and as CC BY-NC-SA 4.0 on Kaggle. The stricter terms are applied here.",
+   "non_commercial": true,
+   "upstream": "Otomoto",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "2d5d8357256b37de715e12126df51566e241763b828ee08a3f835904e4f7484d",
+   "snapshot_date": "2026-10-28",
+   "snapshot_basis": "updated_at in the file",
+   "currency": "PLN",
+   "region_kind": "voivodeship",
+   "limitations": [],
+   "raw_rows": 290623,
+   "clean_rows": 97943,
+   "year_range": [
+    1991,
+    2027
+   ],
+   "report": "data/markets/PL/pl_otomoto_2026_10/report.json",
+   "clean": "data/markets/PL/pl_otomoto_2026_10/clean.parquet",
+   "clean_sha256": "4f47b24230fe6b4e17518a692ac94b863e352d8ea0f918852aae15c245afd430",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-NC-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 97943,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 60,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.245,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 0.996,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.805,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.683,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 1,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:56+00:00"
+  },
+  "us_carscom_2026_10": {
+   "id": "us_carscom_2026_10",
+   "country": "US",
+   "version": "2026-10",
+   "title": "USA Used Car Market (Cars.com, 1.6M listings)",
+   "publisher": "AutoMarketAPI (KTHESAT STUDIO)",
+   "landing_url": "https://huggingface.co/datasets/KTHESAT/usa-used-car-market-cars-com",
+   "licence": "CC-BY-NC-SA-4.0",
+   "licence_note": "Published by AutoMarketAPI (KTHESAT STUDIO) as CC BY 4.0 on Hugging Face and as CC BY-NC-SA 4.0 on Kaggle. The stricter terms are applied here.",
+   "non_commercial": true,
+   "upstream": "Cars.com",
+   "upstream_terms": "not independently cleared",
+   "original_sha256": "96d2b3f7b1eb4ff12cee22914313ebfe50fba8809e37e4e98389e0aa2b6e43e3",
+   "snapshot_date": "2026-10-17",
+   "snapshot_basis": "first_seen_at in the file",
+   "currency": "USD",
+   "region_kind": "state",
+   "limitations": [
+    "Gearbox and engine are missing for about half of the ads, so they are not used.",
+    "Dealer listings only."
+   ],
+   "raw_rows": 854248,
+   "clean_rows": 98299,
+   "year_range": [
+    1991,
+    2027
+   ],
+   "report": "data/markets/US/us_carscom_2026_10/report.json",
+   "clean": "data/markets/US/us_carscom_2026_10/clean.parquet",
+   "clean_sha256": "c91e68f81f2703ddf261ed300c73cf3337681fc2c3971cdaba85850b5f6b5168",
+   "quality": {
+    "passed": true,
+    "max_age_months": 36,
+    "checks": [
+     {
+      "check": "licence",
+      "passed": true,
+      "value": "CC-BY-NC-SA-4.0",
+      "required": "a reviewed licence that allows derivatives"
+     },
+     {
+      "check": "rows",
+      "passed": true,
+      "value": 98299,
+      "required": ">= 1000"
+     },
+     {
+      "check": "brands",
+      "passed": true,
+      "value": 50,
+      "required": ">= 10"
+     },
+     {
+      "check": "top3_brand_share",
+      "passed": true,
+      "value": 0.194,
+      "required": "<= 0.65"
+     },
+     {
+      "check": "mileage_coverage",
+      "passed": true,
+      "value": 1.0,
+      "required": ">= 0.8"
+     },
+     {
+      "check": "price_rises_with_year",
+      "passed": true,
+      "value": 0.789,
+      "required": ">= 0.4"
+     },
+     {
+      "check": "price_falls_with_mileage",
+      "passed": true,
+      "value": -0.798,
+      "required": "<= -0.1"
+     },
+     {
+      "check": "freshness_months",
+      "passed": true,
+      "value": 2,
+      "required": "< 36"
+     }
+    ]
+   },
+   "added_at": "2026-12-23T21:10:56+00:00"
+  }
+ },
+ "models": {
+  "es_automarketapi_2026_10-m1": {
+   "id": "es_automarketapi_2026_10-m1",
+   "country": "ES",
+   "currency": "EUR",
+   "dataset_id": "es_automarketapi_2026_10",
+   "dataset_version": "2026-10",
+   "algorithm": "hist_gb",
+   "trained_at": "2026-12-23T21:10:59+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "power_hp"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "power_hp"
+   ],
+   "metrics": {
+    "mae": 2741.49,
+    "rmse": 7220.18,
+    "mape_pct": 9.68,
+    "median_ape_pct": 7.31,
+    "r2": 0.9262,
+    "r2_log": 0.94
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.8047,
+    "conformal_offset_log": 0.0146,
+    "median_width_pct": 30.4
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 11893,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.532,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.94,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0731,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.8047,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 1.4,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.0842,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.7948,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "20b5c62a424a6e54531e58db54e5e21b2ef7115f69336a87dd13d026e6df64da",
+   "test_rows": 11893,
+   "artifact": "models/markets/ES/es_automarketapi_2026_10-m1.joblib",
+   "artifact_sha256": "47bece0796552a2698618dab4f57d6619788002bb9e0c8ce5158bfb51921eb3d",
+   "report": "reports/markets/ES/es_automarketapi_2026_10-m1.json",
+   "essentials": {
+    "mae": 3416.08,
+    "median_ape_pct": 8.42,
+    "coverage_test": 0.7948,
+    "median_width_pct": 34.9
+   }
+  },
+  "fr_automarketapi_2026_10-m1": {
+   "id": "fr_automarketapi_2026_10-m1",
+   "country": "FR",
+   "currency": "EUR",
+   "dataset_id": "fr_automarketapi_2026_10",
+   "dataset_version": "2026-10",
+   "algorithm": "hist_gb_large",
+   "trained_at": "2026-12-23T21:10:59+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "power_hp"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "power_hp"
+   ],
+   "metrics": {
+    "mae": 3664.21,
+    "rmse": 9251.77,
+    "mape_pct": 10.48,
+    "median_ape_pct": 7.42,
+    "r2": 0.9436,
+    "r2_log": 0.9533
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.7929,
+    "conformal_offset_log": 0.0133,
+    "median_width_pct": 32.9
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 10840,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.584,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9533,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0742,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.7929,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 2.4,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.0937,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.7933,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "a4cf1bd0a098d9a8cfdf226b929465a5fb3d8ee628255e6f351eccd437f57903",
+   "test_rows": 10840,
+   "artifact": "models/markets/FR/fr_automarketapi_2026_10-m1.joblib",
+   "artifact_sha256": "d4d6ce05f5f63473869c8dce7d4358474e3c551a6fc12190e42c432cc6bdfba8",
+   "report": "reports/markets/FR/fr_automarketapi_2026_10-m1.json",
+   "essentials": {
+    "mae": 4836.73,
+    "median_ape_pct": 9.37,
+    "coverage_test": 0.7933,
+    "median_width_pct": 40.0
+   }
+  },
+  "it_automarketapi_2026_10-m1": {
+   "id": "it_automarketapi_2026_10-m1",
+   "country": "IT",
+   "currency": "EUR",
+   "dataset_id": "it_automarketapi_2026_10",
+   "dataset_version": "2026-10",
+   "algorithm": "hist_gb_large",
+   "trained_at": "2026-12-23T21:10:59+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "power_hp"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "power_hp"
+   ],
+   "metrics": {
+    "mae": 2632.06,
+    "rmse": 6018.6,
+    "mape_pct": 10.93,
+    "median_ape_pct": 8.2,
+    "r2": 0.9462,
+    "r2_log": 0.9409
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.8036,
+    "conformal_offset_log": 0.0123,
+    "median_width_pct": 34.9
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 19773,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.557,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9409,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.082,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.8036,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 2.8,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.0931,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.802,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "cf10a004cd98d2d1f5810b34a5d928be30090ac2917e08ad30dbe6f0bf3be988",
+   "test_rows": 19773,
+   "artifact": "models/markets/IT/it_automarketapi_2026_10-m1.joblib",
+   "artifact_sha256": "9db17784f4f79601e11b06caaeca796b86cfe74e00215e2b809d1277f073a92d",
+   "report": "reports/markets/IT/it_automarketapi_2026_10-m1.json",
+   "essentials": {
+    "mae": 3118.14,
+    "median_ape_pct": 9.31,
+    "coverage_test": 0.802,
+    "median_width_pct": 39.2
+   }
+  },
+  "be_automarketapi_2026_10-m1": {
+   "id": "be_automarketapi_2026_10-m1",
+   "country": "BE",
+   "currency": "EUR",
+   "dataset_id": "be_automarketapi_2026_10",
+   "dataset_version": "2026-10",
+   "algorithm": "hist_gb_large",
+   "trained_at": "2026-12-23T21:11:57+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "power_hp"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "power_hp"
+   ],
+   "metrics": {
+    "mae": 2756.66,
+    "rmse": 6415.33,
+    "mape_pct": 10.84,
+    "median_ape_pct": 8.03,
+    "r2": 0.9381,
+    "r2_log": 0.9471
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.8092,
+    "conformal_offset_log": 0.0135,
+    "median_width_pct": 35.2
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 14792,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.641,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9471,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0803,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.8092,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 2.7,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.0962,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.8107,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "2a705ada8a9dad990c477ba2d9458fc9fb3606a11cf54aa24575df37a1a4182a",
+   "test_rows": 14792,
+   "artifact": "models/markets/BE/be_automarketapi_2026_10-m1.joblib",
+   "artifact_sha256": "730aa4ccf6043914deded9722836226d392c3a2d9a44fb8de9b6601ccfe24837",
+   "report": "reports/markets/BE/be_automarketapi_2026_10-m1.json",
+   "essentials": {
+    "mae": 3539.52,
+    "median_ape_pct": 9.62,
+    "coverage_test": 0.8107,
+    "median_width_pct": 41.4
+   }
+  },
+  "de_automarketapi_2026_10-m1": {
+   "id": "de_automarketapi_2026_10-m1",
+   "country": "DE",
+   "currency": "EUR",
+   "dataset_id": "de_automarketapi_2026_10",
+   "dataset_version": "2026-10",
+   "algorithm": "hist_gb_large",
+   "trained_at": "2026-12-23T21:11:56+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "power_hp"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "power_hp"
+   ],
+   "metrics": {
+    "mae": 3261.93,
+    "rmse": 7579.92,
+    "mape_pct": 10.14,
+    "median_ape_pct": 7.6,
+    "r2": 0.9325,
+    "r2_log": 0.9453
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.7963,
+    "conformal_offset_log": 0.0102,
+    "median_width_pct": 32.4
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 19774,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.598,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9453,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.076,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.7963,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 3.0,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.0986,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.7985,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "55240e491d7b68d56876593c3ee9bb3e41753c086739240c76abb51599eb4c18",
+   "test_rows": 19774,
+   "artifact": "models/markets/DE/de_automarketapi_2026_10-m1.joblib",
+   "artifact_sha256": "eecd5ca7afdc81a18c8423eec5105e37bceb159dc21875a93e1c4c63ffc66e57",
+   "report": "reports/markets/DE/de_automarketapi_2026_10-m1.json",
+   "essentials": {
+    "mae": 4314.66,
+    "median_ape_pct": 9.86,
+    "coverage_test": 0.7985,
+    "median_width_pct": 41.3
+   }
+  },
+  "nl_automarketapi_2026_10-m1": {
+   "id": "nl_automarketapi_2026_10-m1",
+   "country": "NL",
+   "currency": "EUR",
+   "dataset_id": "nl_automarketapi_2026_10",
+   "dataset_version": "2026-10",
+   "algorithm": "hist_gb_large",
+   "trained_at": "2026-12-23T21:12:30+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "power_hp"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "power_hp"
+   ],
+   "metrics": {
+    "mae": 2616.04,
+    "rmse": 5520.92,
+    "mape_pct": 9.71,
+    "median_ape_pct": 6.93,
+    "r2": 0.9473,
+    "r2_log": 0.9507
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.8012,
+    "conformal_offset_log": 0.0083,
+    "median_width_pct": 29.9
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 19800,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.669,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9507,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0693,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.8012,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 2.9,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.0822,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.8024,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "23da2f89216724b9902f65ba03fed5e1c079dbcb383333f81ee06fc48effc9f2",
+   "test_rows": 19800,
+   "artifact": "models/markets/NL/nl_automarketapi_2026_10-m1.joblib",
+   "artifact_sha256": "9a4f39fee9b90de8b7423f5b8b346a26562870d2f429205a15529f1955acdf39",
+   "report": "reports/markets/NL/nl_automarketapi_2026_10-m1.json",
+   "essentials": {
+    "mae": 3323.83,
+    "median_ape_pct": 8.22,
+    "coverage_test": 0.8024,
+    "median_width_pct": 35.2
+   }
+  },
+  "ch_autolina_2026_11-m1": {
+   "id": "ch_autolina_2026_11-m1",
+   "country": "CH",
+   "currency": "CHF",
+   "dataset_id": "ch_autolina_2026_11",
+   "dataset_version": "2026-11",
+   "algorithm": "hist_gb_large",
+   "trained_at": "2026-12-23T21:15:48+00:00",
+   "fields": [
+    "power_hp",
+    "engine_cc",
+    "region"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "power_hp",
+    "engine_cc",
+    "region"
+   ],
+   "metrics": {
+    "mae": 4572.93,
+    "rmse": 9350.51,
+    "mape_pct": 16.46,
+    "median_ape_pct": 9.27,
+    "r2": 0.9163,
+    "r2_log": 0.918
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.7966,
+    "conformal_offset_log": 0.0173,
+    "median_width_pct": 41.4
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 15434,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.619,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.918,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0927,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.7966,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 2.3,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.119,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.7937,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "78001777893bca2c3dacf2e6333794345b9bdf671540459567ea9b65071a6f9e",
+   "test_rows": 15434,
+   "artifact": "models/markets/CH/ch_autolina_2026_11-m1.joblib",
+   "artifact_sha256": "6f34ef437fcd4c27d7937c9fe45a7d4bef615f9bc7b25bff357dad3b151124f0",
+   "report": "reports/markets/CH/ch_autolina_2026_11-m1.json",
+   "essentials": {
+    "mae": 5959.76,
+    "median_ape_pct": 11.9,
+    "coverage_test": 0.7937,
+    "median_width_pct": 50.4
+   }
+  },
+  "at_automarketapi_2026_10-m1": {
+   "id": "at_automarketapi_2026_10-m1",
+   "country": "AT",
+   "currency": "EUR",
+   "dataset_id": "at_automarketapi_2026_10",
+   "dataset_version": "2026-10",
+   "algorithm": "hist_gb_large",
+   "trained_at": "2026-12-23T21:14:49+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "power_hp"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "power_hp"
+   ],
+   "metrics": {
+    "mae": 3411.95,
+    "rmse": 6596.42,
+    "mape_pct": 10.8,
+    "median_ape_pct": 8.12,
+    "r2": 0.9229,
+    "r2_log": 0.9337
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.7962,
+    "conformal_offset_log": 0.0129,
+    "median_width_pct": 34.3
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 12281,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.614,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9337,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0812,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.7962,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 2.5,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.0966,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.8007,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "39177bfaaf4b6b9ff911f66c716217bd363a2fb74348246c3e121bbd1d2e8175",
+   "test_rows": 12281,
+   "artifact": "models/markets/AT/at_automarketapi_2026_10-m1.joblib",
+   "artifact_sha256": "8655589bbd04581d2dcf66a005a5775ca3757a6e87036afd8bfd861342b43f00",
+   "report": "reports/markets/AT/at_automarketapi_2026_10-m1.json",
+   "essentials": {
+    "mae": 4171.57,
+    "median_ape_pct": 9.66,
+    "coverage_test": 0.8007,
+    "median_width_pct": 41.5
+   }
+  },
+  "fi_nordic_2026_12-m1": {
+   "id": "fi_nordic_2026_12-m1",
+   "country": "FI",
+   "currency": "EUR",
+   "dataset_id": "fi_nordic_2026_12",
+   "dataset_version": "2026-12",
+   "algorithm": "hist_gb_large",
+   "trained_at": "2026-12-23T21:16:46+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "power_hp",
+    "body_type"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "power_hp",
+    "body_type"
+   ],
+   "metrics": {
+    "mae": 2636.19,
+    "rmse": 4956.92,
+    "mape_pct": 8.91,
+    "median_ape_pct": 6.26,
+    "r2": 0.9258,
+    "r2_log": 0.9389
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.7998,
+    "conformal_offset_log": 0.0139,
+    "median_width_pct": 30.6
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 9439,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.631,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9389,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0626,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.7998,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 2.9,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.0745,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.8043,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "736598ace012096b2980e05c1ffce2a187fd0c5873f71ff0ba3936cf65840f1e",
+   "test_rows": 9439,
+   "artifact": "models/markets/FI/fi_nordic_2026_12-m1.joblib",
+   "artifact_sha256": "9e11bc0bce32484dbb32330bb3be94dd9ba0af42516f639bfdcae0976611b247",
+   "report": "reports/markets/FI/fi_nordic_2026_12-m1.json",
+   "essentials": {
+    "mae": 3247.73,
+    "median_ape_pct": 7.45,
+    "coverage_test": 0.8043,
+    "median_width_pct": 34.6
+   }
+  },
+  "tr_used_2026_04-m1": {
+   "id": "tr_used_2026_04-m1",
+   "country": "TR",
+   "currency": "TRY",
+   "dataset_id": "tr_used_2026_04",
+   "dataset_version": "2026-04",
+   "algorithm": "hist_gb",
+   "trained_at": "2026-12-23T21:21:54+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "power_hp",
+    "engine_cc",
+    "body_type",
+    "region"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "power_hp",
+    "engine_cc",
+    "body_type",
+    "region"
+   ],
+   "metrics": {
+    "mae": 71588.85,
+    "rmse": 108955.09,
+    "mape_pct": 10.63,
+    "median_ape_pct": 7.85,
+    "r2": 0.9469,
+    "r2_log": 0.9437
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.7913,
+    "conformal_offset_log": 0.0125,
+    "median_width_pct": 32.3
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 10532,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.701,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9437,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0785,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.7913,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 1.3,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.0944,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.7959,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "12d0088eca3ae465ead9059073e292290f743fac93024dd62560674e130fda47",
+   "test_rows": 10532,
+   "artifact": "models/markets/TR/tr_used_2026_04-m1.joblib",
+   "artifact_sha256": "3e86282d63eb33c3d7fbae50ea532f9ae0403e0b8aa89ed76885b924aa8d72ee",
+   "report": "reports/markets/TR/tr_used_2026_04-m1.json",
+   "essentials": {
+    "mae": 85188.76,
+    "median_ape_pct": 9.44,
+    "coverage_test": 0.7959,
+    "median_width_pct": 36.2
+   }
+  },
+  "kr_encar_2026_12-m1": {
+   "id": "kr_encar_2026_12-m1",
+   "country": "KR",
+   "currency": "KRW",
+   "dataset_id": "kr_encar_2026_12",
+   "dataset_version": "2026-12",
+   "algorithm": "hist_gb_large",
+   "trained_at": "2026-12-23T21:21:43+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "engine_cc"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "engine_cc"
+   ],
+   "metrics": {
+    "mae": 3628040.92,
+    "rmse": 11022970.25,
+    "mape_pct": 12.89,
+    "median_ape_pct": 9.51,
+    "r2": 0.8457,
+    "r2_log": 0.9304
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.7983,
+    "conformal_offset_log": 0.0102,
+    "median_width_pct": 40.9
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 19904,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.62,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9304,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0951,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.7983,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 2.5,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.1008,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.7999,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "c24541f2299f23d06ec679f77b4e92503cb6390a8dd5194c81fb912625d9b51f",
+   "test_rows": 19904,
+   "artifact": "models/markets/KR/kr_encar_2026_12-m1.joblib",
+   "artifact_sha256": "0f2746e971f90dd93c47498b9e2ccba24fda3de928ca8e946201781771169590",
+   "report": "reports/markets/KR/kr_encar_2026_12-m1.json",
+   "essentials": {
+    "mae": 3975873.5,
+    "median_ape_pct": 10.08,
+    "coverage_test": 0.7999,
+    "median_width_pct": 43.3
+   }
+  },
+  "eg_classifieds_2026_08-m1": {
+   "id": "eg_classifieds_2026_08-m1",
+   "country": "EG",
+   "currency": "EGP",
+   "dataset_id": "eg_classifieds_2026_08",
+   "dataset_version": "2026-08",
+   "algorithm": "random_forest",
+   "trained_at": "2026-12-23T21:22:25+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "region"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "region"
+   ],
+   "metrics": {
+    "mae": 126403.99,
+    "rmse": 372809.14,
+    "mape_pct": 12.24,
+    "median_ape_pct": 8.36,
+    "r2": 0.9226,
+    "r2_log": 0.9569
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.8046,
+    "conformal_offset_log": 0.0249,
+    "median_width_pct": 39.7
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 3880,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.54,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9569,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0836,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.8046,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 10.3,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.0841,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.7997,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "e413c6be2db9a322c471af27d5607ff7816e14ec84e5570d64eecb171b90b7c4",
+   "test_rows": 3880,
+   "artifact": "models/markets/EG/eg_classifieds_2026_08-m1.joblib",
+   "artifact_sha256": "e80f1ac966cf5ad95324b93bf325103139f879386fe6e295a778afc6eb27cbd2",
+   "report": "reports/markets/EG/eg_classifieds_2026_08-m1.json",
+   "essentials": {
+    "mae": 127583.91,
+    "median_ape_pct": 8.41,
+    "coverage_test": 0.7997,
+    "median_width_pct": 39.6
+   }
+  },
+  "gb_autotrader_2026_10-m1": {
+   "id": "gb_autotrader_2026_10-m1",
+   "country": "GB",
+   "currency": "GBP",
+   "dataset_id": "gb_autotrader_2026_10",
+   "dataset_version": "2026-10",
+   "algorithm": "hist_gb_large",
+   "trained_at": "2026-12-23T21:21:43+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "power_hp",
+    "body_type",
+    "region"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "power_hp",
+    "body_type",
+    "region"
+   ],
+   "metrics": {
+    "mae": 1863.06,
+    "rmse": 5786.0,
+    "mape_pct": 11.83,
+    "median_ape_pct": 7.77,
+    "r2": 0.9123,
+    "r2_log": 0.9589
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.8005,
+    "conformal_offset_log": 0.0108,
+    "median_width_pct": 33.6
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 19662,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.723,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9589,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0777,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.8005,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 2.4,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.0907,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.8009,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "00d14f0dc92558e78312db8ff9663a4453a45d7e173a41338f3435d6a3c5f189",
+   "test_rows": 19662,
+   "artifact": "models/markets/GB/gb_autotrader_2026_10-m1.joblib",
+   "artifact_sha256": "9d509610ad9750d418ead6b191287f6235e79f35fbbfdc8aa174cfbc2fb864cf",
+   "report": "reports/markets/GB/gb_autotrader_2026_10-m1.json",
+   "essentials": {
+    "mae": 2371.46,
+    "median_ape_pct": 9.07,
+    "coverage_test": 0.8009,
+    "median_width_pct": 39.3
+   }
+  },
+  "tn_used_2024_09-m1": {
+   "id": "tn_used_2024_09-m1",
+   "country": "TN",
+   "currency": "TND",
+   "dataset_id": "tn_used_2024_09",
+   "dataset_version": "2024-09",
+   "algorithm": "random_forest",
+   "trained_at": "2026-12-23T21:22:31+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "engine_cc",
+    "body_type",
+    "region"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "engine_cc",
+    "body_type",
+    "region"
+   ],
+   "metrics": {
+    "mae": 12630.07,
+    "rmse": 37358.9,
+    "mape_pct": 21.53,
+    "median_ape_pct": 11.98,
+    "r2": 0.4297,
+    "r2_log": 0.6881
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.7862,
+    "conformal_offset_log": 0.1107,
+    "median_width_pct": 58.8
+   },
+   "validation": {
+    "passed": false,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 566,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.319,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": false,
+      "value": 0.6881,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.1198,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.7862,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 2.9,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.1135,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.8074,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "3c956208dc9e2b6af5bd250732c1232403373453c48fc093d8842a0c0327cc97",
+   "test_rows": 566,
+   "artifact": "models/markets/TN/tn_used_2024_09-m1.joblib",
+   "artifact_sha256": "06804496806e4c3a0a56cc5f97aa6d25e72f5298ec7524e192fc6d83c0c93233",
+   "report": "reports/markets/TN/tn_used_2024_09-m1.json",
+   "essentials": {
+    "mae": 12470.76,
+    "median_ape_pct": 11.35,
+    "coverage_test": 0.8074,
+    "median_width_pct": 59.9
+   }
+  },
+  "sa_used_2026_11-m1": {
+   "id": "sa_used_2026_11-m1",
+   "country": "SA",
+   "currency": "SAR",
+   "dataset_id": "sa_used_2026_11",
+   "dataset_version": "2026-11",
+   "algorithm": "random_forest",
+   "trained_at": "2026-12-23T21:22:42+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "engine_cc"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "engine_cc"
+   ],
+   "metrics": {
+    "mae": 8461.77,
+    "rmse": 17452.46,
+    "mape_pct": 10.0,
+    "median_ape_pct": 8.05,
+    "r2": 0.9174,
+    "r2_log": 0.9398
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.7865,
+    "conformal_offset_log": 0.0541,
+    "median_width_pct": 31.8
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 445,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.27,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9398,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0805,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.7865,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 2.4,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.083,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.8022,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "0b93e905026daf9b6bac985bce31ae8c52e4badc89c6ffeafa10f364404370bb",
+   "test_rows": 445,
+   "artifact": "models/markets/SA/sa_used_2026_11-m1.joblib",
+   "artifact_sha256": "d725839da4f790dde1b6abf0d7cf72c5c7d41ce59ce64b58c9d0973c754e9e31",
+   "report": "reports/markets/SA/sa_used_2026_11-m1.json",
+   "essentials": {
+    "mae": 8884.47,
+    "median_ape_pct": 8.3,
+    "coverage_test": 0.8022,
+    "median_width_pct": 33.0
+   }
+  },
+  "in_used_2024_11-m1": {
+   "id": "in_used_2024_11-m1",
+   "country": "IN",
+   "currency": "INR",
+   "dataset_id": "in_used_2024_11",
+   "dataset_version": "2024-11",
+   "algorithm": "hist_gb",
+   "trained_at": "2026-12-23T21:22:46+00:00",
+   "fields": [
+    "fuel",
+    "gearbox"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox"
+   ],
+   "metrics": {
+    "mae": 159641.83,
+    "rmse": 403684.43,
+    "mape_pct": 28.27,
+    "median_ape_pct": 13.52,
+    "r2": 0.8696,
+    "r2_log": 0.8958
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.7985,
+    "conformal_offset_log": 0.0501,
+    "median_width_pct": 53.8
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 2591,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.425,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.8958,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.1352,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.7985,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 1.1,
+      "required": "<= 40"
+     }
+    ]
+   },
+   "clean_sha256": "5ac550bcd0c48b7ed783cd88780fbae9ecfd07157bddf14e3499d851434a1e5c",
+   "test_rows": 2591,
+   "artifact": "models/markets/IN/in_used_2024_11-m1.joblib",
+   "artifact_sha256": "1cbe22359cd6f8fe310d065b5cbdc336d262612e8e75aba222cec12e06cc0ba1",
+   "report": "reports/markets/IN/in_used_2024_11-m1.json",
+   "essentials": null
+  },
+  "ma_avito_2025_04-m1": {
+   "id": "ma_avito_2025_04-m1",
+   "country": "MA",
+   "currency": "MAD",
+   "dataset_id": "ma_avito_2025_04",
+   "dataset_version": "2025-04",
+   "algorithm": "hist_gb",
+   "trained_at": "2026-12-23T21:22:59+00:00",
+   "fields": [
+    "fuel",
+    "gearbox"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox"
+   ],
+   "metrics": {
+    "mae": 24818.89,
+    "rmse": 110986.11,
+    "mape_pct": 17.34,
+    "median_ape_pct": 9.45,
+    "r2": 0.4859,
+    "r2_log": 0.8454
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.795,
+    "conformal_offset_log": 0.0143,
+    "median_width_pct": 40.0
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 11159,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.492,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.8454,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0945,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.795,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 1.3,
+      "required": "<= 40"
+     }
+    ]
+   },
+   "clean_sha256": "8b8272972ac07d201bdd267b016e8956879203aa7ffef0158814fe61f92b915b",
+   "test_rows": 11159,
+   "artifact": "models/markets/MA/ma_avito_2025_04-m1.joblib",
+   "artifact_sha256": "f74d2b8bfd0e6c88668ace0e9ffcadd77138666d66c4148a677c4eaf1da94d0d",
+   "report": "reports/markets/MA/ma_avito_2025_04-m1.json",
+   "essentials": null
+  },
+  "az_turboaz_2025_06-m1": {
+   "id": "az_turboaz_2025_06-m1",
+   "country": "AZ",
+   "currency": "AZN",
+   "dataset_id": "az_turboaz_2025_06",
+   "dataset_version": "2025-06",
+   "algorithm": "hist_gb",
+   "trained_at": "2026-12-23T21:23:12+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "power_hp",
+    "engine_cc",
+    "body_type",
+    "region"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "power_hp",
+    "engine_cc",
+    "body_type",
+    "region"
+   ],
+   "metrics": {
+    "mae": 2194.49,
+    "rmse": 3196.27,
+    "mape_pct": 11.77,
+    "median_ape_pct": 9.29,
+    "r2": 0.909,
+    "r2_log": 0.9083
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.8951,
+    "conformal_offset_log": 0.1167,
+    "median_width_pct": 45.5
+   },
+   "validation": {
+    "passed": false,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 267,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.512,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9083,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0929,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": false,
+      "value": 0.8951,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 1.1,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.0895,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": false,
+      "value": 0.8801,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "e21984b817d3e62ab1743b8fd7331dcc8c02991a8e2ff7e97d51fc4de2475909",
+   "test_rows": 267,
+   "artifact": "models/markets/AZ/az_turboaz_2025_06-m1.joblib",
+   "artifact_sha256": "844d72c929bf08df77a9f9ac0468bc3e396748a5aea540707657d206f6142104",
+   "report": "reports/markets/AZ/az_turboaz_2025_06-m1.json",
+   "essentials": {
+    "mae": 2329.4,
+    "median_ape_pct": 8.95,
+    "coverage_test": 0.8801,
+    "median_width_pct": 47.5
+   }
+  },
+  "rs_used_2024_10-m1": {
+   "id": "rs_used_2024_10-m1",
+   "country": "RS",
+   "currency": "EUR",
+   "dataset_id": "rs_used_2024_10",
+   "dataset_version": "2024-10",
+   "algorithm": "random_forest",
+   "trained_at": "2026-12-23T21:23:06+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "power_hp",
+    "engine_cc",
+    "body_type"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "power_hp",
+    "engine_cc",
+    "body_type"
+   ],
+   "metrics": {
+    "mae": 855.39,
+    "rmse": 1474.13,
+    "mape_pct": 29.39,
+    "median_ape_pct": 16.15,
+    "r2": 0.8848,
+    "r2_log": 0.8257
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.8102,
+    "conformal_offset_log": 0.1123,
+    "median_width_pct": 73.3
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 1296,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.549,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.8257,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.1615,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.8102,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 5.3,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.1726,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.8056,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "52cca569a2542a6d9699eab1ac1af06b63ae636a01d69b0637d02607d2c1457d",
+   "test_rows": 1296,
+   "artifact": "models/markets/RS/rs_used_2024_10-m1.joblib",
+   "artifact_sha256": "7d95043d2562cb0e46d1f720b00474340b3f539073d1aa02292ea70c4913c320",
+   "report": "reports/markets/RS/rs_used_2024_10-m1.json",
+   "essentials": {
+    "mae": 949.29,
+    "median_ape_pct": 17.26,
+    "coverage_test": 0.8056,
+    "median_width_pct": 76.3
+   }
+  },
+  "au_used_2025_03-m1": {
+   "id": "au_used_2025_03-m1",
+   "country": "AU",
+   "currency": "AUD",
+   "dataset_id": "au_used_2025_03",
+   "dataset_version": "2025-03",
+   "algorithm": "hist_gb",
+   "trained_at": "2026-12-23T21:23:21+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "engine_cc",
+    "body_type",
+    "region"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "engine_cc",
+    "body_type",
+    "region"
+   ],
+   "metrics": {
+    "mae": 4343.1,
+    "rmse": 6694.44,
+    "mape_pct": 10.57,
+    "median_ape_pct": 8.12,
+    "r2": 0.9124,
+    "r2_log": 0.9171
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.8043,
+    "conformal_offset_log": 0.0312,
+    "median_width_pct": 35.1
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 2627,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.58,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9171,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0812,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.8043,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 1.2,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.0926,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.7948,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "401e0340e001262c1a2c06e6059ad45ecf3d0268fc95ce1f3af4c81ea2d34964",
+   "test_rows": 2627,
+   "artifact": "models/markets/AU/au_used_2025_03-m1.joblib",
+   "artifact_sha256": "72dd91a032031f25beda767bdf14938a12c7e2cf28c86644d949012aa9098c09",
+   "report": "reports/markets/AU/au_used_2025_03-m1.json",
+   "essentials": {
+    "mae": 5311.21,
+    "median_ape_pct": 9.26,
+    "coverage_test": 0.7948,
+    "median_width_pct": 39.9
+   }
+  },
+  "pl_otomoto_2026_10-m1": {
+   "id": "pl_otomoto_2026_10-m1",
+   "country": "PL",
+   "currency": "PLN",
+   "dataset_id": "pl_otomoto_2026_10",
+   "dataset_version": "2026-10",
+   "algorithm": "hist_gb",
+   "trained_at": "2026-12-23T21:23:24+00:00",
+   "fields": [
+    "fuel",
+    "gearbox",
+    "power_hp",
+    "engine_cc",
+    "body_type",
+    "region"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "gearbox",
+    "power_hp",
+    "engine_cc",
+    "body_type",
+    "region"
+   ],
+   "metrics": {
+    "mae": 11725.06,
+    "rmse": 25703.04,
+    "mape_pct": 23.59,
+    "median_ape_pct": 12.56,
+    "r2": 0.898,
+    "r2_log": 0.9076
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.8047,
+    "conformal_offset_log": 0.0178,
+    "median_width_pct": 54.2
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 19589,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.616,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9076,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.1256,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.8047,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 1.4,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.1436,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.7975,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "4f47b24230fe6b4e17518a692ac94b863e352d8ea0f918852aae15c245afd430",
+   "test_rows": 19589,
+   "artifact": "models/markets/PL/pl_otomoto_2026_10-m1.joblib",
+   "artifact_sha256": "e3341e487170237ff2307caa2fe7835f7910e20106f1d41a8bcd0f417012323a",
+   "report": "reports/markets/PL/pl_otomoto_2026_10-m1.json",
+   "essentials": {
+    "mae": 13567.54,
+    "median_ape_pct": 14.36,
+    "coverage_test": 0.7975,
+    "median_width_pct": 61.9
+   }
+  },
+  "us_carscom_2026_10-m1": {
+   "id": "us_carscom_2026_10-m1",
+   "country": "US",
+   "currency": "USD",
+   "dataset_id": "us_carscom_2026_10",
+   "dataset_version": "2026-10",
+   "algorithm": "hist_gb_large",
+   "trained_at": "2026-12-23T21:23:30+00:00",
+   "fields": [
+    "fuel",
+    "body_type",
+    "trim",
+    "region"
+   ],
+   "features": [
+    "brand",
+    "brand_model",
+    "age",
+    "log_km",
+    "km_per_year",
+    "km_missing",
+    "fuel",
+    "body_type",
+    "brand_model_trim",
+    "region"
+   ],
+   "metrics": {
+    "mae": 3606.97,
+    "rmse": 9317.28,
+    "mape_pct": 11.21,
+    "median_ape_pct": 7.22,
+    "r2": 0.9045,
+    "r2_log": 0.9397
+   },
+   "interval": {
+    "target": 0.8,
+    "coverage_test": 0.8081,
+    "conformal_offset_log": 0.0148,
+    "median_width_pct": 34.3
+   },
+   "validation": {
+    "passed": true,
+    "checks": [
+     {
+      "check": "test_rows",
+      "passed": true,
+      "value": 19660,
+      "required": ">= 200"
+     },
+     {
+      "check": "mae_gain_vs_baseline",
+      "passed": true,
+      "value": 0.634,
+      "required": ">= 0.15"
+     },
+     {
+      "check": "r2_log",
+      "passed": true,
+      "value": 0.9397,
+      "required": ">= 0.75"
+     },
+     {
+      "check": "median_ape",
+      "passed": true,
+      "value": 0.0722,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "interval_coverage",
+      "passed": true,
+      "value": 0.8081,
+      "required": "0.75 to 0.85"
+     },
+     {
+      "check": "artifact_mb",
+      "passed": true,
+      "value": 3.2,
+      "required": "<= 40"
+     },
+     {
+      "check": "essentials_median_ape",
+      "passed": true,
+      "value": 0.0971,
+      "required": "<= 0.2"
+     },
+     {
+      "check": "essentials_coverage",
+      "passed": true,
+      "value": 0.8017,
+      "required": "0.75 to 0.85"
+     }
+    ]
+   },
+   "clean_sha256": "c91e68f81f2703ddf261ed300c73cf3337681fc2c3971cdaba85850b5f6b5168",
+   "test_rows": 19660,
+   "artifact": "models/markets/US/us_carscom_2026_10-m1.joblib",
+   "artifact_sha256": "fff651b3b370e008c22e01793948942022bf732a4484d2573312d3cc3d19b384",
+   "report": "reports/markets/US/us_carscom_2026_10-m1.json",
+   "essentials": {
+    "mae": 5035.38,
+    "median_ape_pct": 9.71,
+    "coverage_test": 0.8017,
+    "median_width_pct": 43.5
+   }
+  }
+ }
+}

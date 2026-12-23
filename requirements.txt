@@ -1,6 +1,9 @@
 pandas>=2.2
 numpy>=1.26
-scikit-learn>=1.4
+# Exact version: models/model.joblib and the country models are pickles, which only load safely
+# in the version that wrote them. Retrain before changing it.
+scikit-learn==1.9.1
+pyarrow>=15.0          # Parquet tables of the country markets
 joblib>=1.3
 matplotlib>=3.8
 jupyter>=1.0
@@ -12,3 +15,4 @@ pydantic>=2.6
 python-dotenv>=1.0
 python-multipart>=0.0.9
 pytest>=8.0
+httpx>=0.27            # needed by FastAPI's TestClient
