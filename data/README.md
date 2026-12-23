@@ -22,7 +22,7 @@ exist in this repo, and they must not be confused with each other:
 
 ## Why a foreign reference dataset at all
 
-CLAUDE.md and PLAN.md call for cleaning, EDA, and model comparison to run on real data, not
+PLAN.md calls for cleaning, EDA, and model comparison to run on real data, not
 synthetic data, before the project is considered to be making progress — but there is currently
 no legal way to get real Algerian listings. Rather than stall Week 1/2 entirely, or fabricate
 Algerian-looking numbers (explicitly forbidden), this project uses a genuinely real, properly

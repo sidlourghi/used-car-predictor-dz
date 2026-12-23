@@ -97,4 +97,4 @@ Per `docs/data_sources.md`, the project continues on a licensed foreign referenc
 (CarDekho, India) so the pipeline stays provable on real data while this request is pending.
 A real Algerian dataset — from this authorization, or from a small hand-collected sample the
 project owner decides to gather themselves — remains the goal before the project is called done
-(see `CLAUDE.md` §12, Definition of Done).
+(see the project's Definition of Done).
